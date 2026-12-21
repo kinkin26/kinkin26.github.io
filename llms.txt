@@ -43,5 +43,6 @@
 - [Accueil](https://kinkinvintage.fr/)
 - [Liens](https://kinkinvintage.fr/liens/)
 - [Je cherche une pièce : recherche de Schott sur demande, gratuite](https://kinkinvintage.fr/je-cherche/)
+- [Avis clients : avis réels Vinted et eBay, avec liens vers les profils](https://kinkinvintage.fr/avis/)
 - [Schott à l'écran : films, pochettes et musiciens, avec le statut de chaque référence](https://kinkinvintage.fr/schott-a-l-ecran/)
 - [Mentions légales](https://kinkinvintage.fr/mentions-legales.html)
