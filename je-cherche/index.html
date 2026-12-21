@@ -33,7 +33,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #560613;outline-offset
 .accord input{width:auto;margin-top:4px}
 button{font:600 12px/1 system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;background:#560613;color:#f3e8d8;border:0;border-radius:99px;padding:17px 26px;cursor:pointer;justify-self:start}
 button[disabled]{opacity:.6;cursor:wait}
-.piege{position:absolute;left:-9999px}
+.piege{position:absolute;left:-9999px}.secours{margin:0;background:#560613;color:#fbf3e6;border-radius:4px;padding:14px 16px;font-size:15px}.secours a{color:#fbf3e6;font-weight:600}
 .merci{display:none;background:#ebe0ce;border-radius:6px;padding:28px}.merci h2{font-size:30px}
 .note{font-size:13.5px;color:#7a6d62;margin-top:28px}
 @media(max-width:640px){.etapes{grid-template-columns:1fr}.deux{grid-template-columns:1fr}form{padding:20px}}
@@ -46,11 +46,7 @@ button[disabled]{opacity:.6;cursor:wait}
 <h1>Vous cherchez un Schott <em>précis</em>&nbsp;?</h1>
 <p class="intro">Un Perfecto 618 en 42, un caban 740N, un blouson aviateur 184SM… Dites-nous le modèle, la taille et votre budget. Nous chinons des Schott Made in USA chaque semaine : dès qu'une pièce correspond, vous êtes le premier prévenu, avant sa mise en vente.</p>
 <ol class="etapes"><li>Vous décrivez la pièce, la taille et votre budget maximum.</li><li>Nous la cherchons dans nos arrivages et nos sources.</li><li>Une pièce correspond : on vous écrit avec les photos. Vous êtes libre de dire non.</li></ol>
-<form id="demande" action="https://formsubmit.co/qchartoirepro@gmail.com" method="POST">
-<input type="hidden" name="_subject" value="Kinkin Vintage — nouvelle recherche">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_captcha" value="false">
-<input type="hidden" name="_next" value="https://kinkinvintage.fr/je-cherche/?merci=1">
+<form id="demande" action="https://recherches.srv1631693.hstgr.cloud/demande" method="POST">
 <input type="text" name="_honey" class="piege" tabindex="-1" autocomplete="off" aria-hidden="true">
 <label>La pièce recherchée <small>Modèle, couleur, époque : ce que vous savez.</small><input name="piece" required maxlength="160" list="modeles" placeholder="Ex. Perfecto 618 noir, années 80"></label>
 <datalist id="modeles"><option value="Perfecto 618 (One Star)"><option value="Perfecto 118"><option value="Perfecto 613"><option value="Perfecto 125"><option value="Perfecto femme"><option value="Caban cuir 140"><option value="Caban laine 740N"><option value="Blouson aviateur 184SM (A-2)"><option value="Blouson MA-1"><option value="Blouson en mouton B-3"><option value="Café racer 641"><option value="Barn coat, workwear"></datalist>
@@ -65,14 +61,13 @@ button[disabled]{opacity:.6;cursor:wait}
 </div>
 <label class="accord"><input type="checkbox" name="accord" value="oui" required> J'accepte que Kinkin Vintage garde cette demande pour me recontacter au sujet de cette recherche. Elle est effacée sur simple demande et au plus tard après 12 mois.</label>
 <button type="submit">Envoyer ma recherche</button>
+<p class="secours" id="secours" role="alert" hidden>L'envoi n'a pas abouti. Écrivez-nous directement sur <a href="https://ig.me/m/kinkinvintagefr" rel="noopener">Instagram</a> avec le modèle, la taille et votre budget : nous vous répondons vite.</p>
 </form>
 <div class="merci" id="merci" role="status" tabindex="-1"><h2>Merci, c'est noté.</h2><p>Nous vous écrivons dès qu'une pièce correspond. En attendant, nos pièces en vente sont sur <a href="/">l'accueil</a> et sur <a href="https://www.vinted.fr/member/18384941" rel="noopener">Vinted</a>.</p></div>
-<p class="note">Gratuit et sans engagement. Votre demande nous parvient par e-mail via le service FormSubmit ; elle sert seulement à cette recherche, n'est ni vendue ni partagée. <a href="/mentions-legales.html">Mentions légales</a>.</p>
+<p class="note">Gratuit et sans engagement. Votre demande arrive directement chez nous, sans service tiers ; elle sert seulement à cette recherche, n'est ni vendue ni partagée. <a href="/mentions-legales.html">Mentions légales</a>.</p>
 </main>
 <script>(function(){var f=document.getElementById('demande'),m=document.getElementById('merci');function ok(){f.style.display='none';m.style.display='block';m.focus();if(window.umami)umami.track('recherche-envoyee');if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'recherche-envoyee',event:true})}
-if(/[?&]merci=1/.test(location.search))ok();
-f.addEventListener('submit',function(e){if(!window.fetch)return;e.preventDefault();var b=f.querySelector('button');b.disabled=true;b.textContent='Envoi…';
-fetch(f.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)}).then(function(r){return r.json()}).then(function(j){if(String(j.success)==='true')ok();else throw 0}).catch(function(){f.submit()})})})()</script>
+f.addEventListener('submit',function(e){e.preventDefault();var b=f.querySelector('button'),sc=document.getElementById('secours');sc.hidden=true;b.disabled=true;b.textContent='Envoi…';function ko(){b.disabled=false;b.textContent='Envoyer ma recherche';sc.hidden=false;sc.scrollIntoView({block:'center'});if(window.umami)umami.track('recherche-echec')}if(!window.fetch||!window.AbortController){ko();return}var c=new AbortController(),t=setTimeout(function(){c.abort()},8000);fetch(f.action,{method:'POST',body:new URLSearchParams(new FormData(f)),signal:c.signal}).then(function(r){clearTimeout(t);return r.json().then(function(j){if(r.ok&&j.ok)ok();else ko()})}).catch(function(){clearTimeout(t);ko()})})})()</script>
 <script defer src="https://stats.srv1631693.hstgr.cloud/script.js" data-website-id="70717b8f-e4e3-4f1a-9be2-9932582f2755" data-domains="kinkinvintage.fr"></script>
 <script data-goatcounter="https://kinkinvintage.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>document.addEventListener("click",e=>{const a=e.target.closest("a[data-sortie]");if(!a)return;const n="sortie-"+a.dataset.sortie;if(window.umami)umami.track(n);if(window.goatcounter&&goatcounter.count)goatcounter.count({path:n,title:a.href,event:true})});</script>
