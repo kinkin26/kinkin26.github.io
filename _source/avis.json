@@ -1,0 +1,16 @@
+{
+ "_note": "Avis RÉELS, recopiés mot pour mot des pages publiques le 21/12/2026 19:4x (session Site). Sélection déclarée sur la page ; aucun balisage AggregateRating (Google : « Don't aggregate reviews or ratings from other websites », developers.google.com/search/docs/appearance/structured-data/review-snippet). Mettre à jour à la main, jamais inventer.",
+ "releve": "2026-12-21",
+ "sources": [
+  {"nom": "Vinted", "note": "5/5", "nombre": 752, "detail": "473 évaluations de membres, 279 automatiques", "url": "https://www.vinted.fr/member/18384941?tab=feedback"},
+  {"nom": "eBay", "note": "100 % d'évaluations positives sur 12 mois", "nombre": 69, "detail": "score d'évaluation eBay", "url": "https://www.ebay.fr/fdbk/feedback_profile/kinkinvintage?filter=feedback_page:RECEIVED_AS_SELLER"}
+ ],
+ "avis": [
+  {"texte": "Tout s’est très bien passé, de la réactivité par message à l’envoi rapide et soigné. L’article correspond parfaitement à la description.", "source": "Vinted", "quand": "décembre 2026"},
+  {"texte": "Parfait ! L’article est conforme à mes attentes. Vendeur sérieux et arrangeant, réponds rapidement aux messages. Je recommande !", "source": "Vinted", "quand": "décembre 2026"},
+  {"texte": "Veste superbe, très bon état. Je suis très content de mon achat !", "source": "eBay, achat vérifié (caban Schott)", "quand": "décembre 2026"},
+  {"texte": "Transaction parfaite, attentif à l'emballage 👌", "source": "Vinted", "quand": "décembre 2026"},
+  {"texte": "absolutely fabulous!! would have given 6 stars.", "source": "Vinted, acheteur étranger", "quand": "décembre 2026"},
+  {"texte": "Rien à redire, parfait du début à la fin.", "source": "Vinted", "quand": "novembre 2026"}
+ ]
+}
