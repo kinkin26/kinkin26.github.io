@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kinkin26.github.io/sitemap.xml
+Sitemap: https://kinkinvintage.fr/sitemap.xml

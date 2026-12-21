@@ -39,6 +39,7 @@
 - Qui est derrière Kinkin Vintage ? Une micro-entreprise de la Drôme, créée en 2024, qui vend sur Vinted depuis 2022. Les pièces sont choisies, photographiées, mesurées et expédiées sur place, une par une.
 
 ## Pages
-- [Accueil](https://kinkin26.github.io/)
-- [Liens](https://kinkin26.github.io/liens/)
-- [Mentions légales](https://kinkin26.github.io/mentions-legales.html)
+- [Accueil](https://kinkinvintage.fr/)
+- [Liens](https://kinkinvintage.fr/liens/)
+- [Schott à l'écran : films, pochettes et musiciens, avec le statut de chaque référence](https://kinkinvintage.fr/schott-a-l-ecran/)
+- [Mentions légales](https://kinkinvintage.fr/mentions-legales.html)
