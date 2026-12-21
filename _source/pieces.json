@@ -1,19 +1,224 @@
 {
-  "maj": "2026-12-21",
-  "note": "Pièces Schott Made in USA en ligne sur Vinted kinkin26 (Bleam query_listings du 21/12/2026). Prix = prix Vinted du jour de maj. Une pièce vendue se retire d'ici, puis : python3 -I ~/KINKIN_OS/atelier/scripts/site_vitrine.py construire",
-  "pieces": [
-    {"ref": "10581823231", "type": "Perfecto", "nom": "Perfecto 1928 D-pocket, édition des 75 ans", "detail": "Réplique du premier Perfecto, sortie en 2003. Série de 1 500 pièces, numéro 327 frappé dans le cuir. Vachette naked noire.", "taille": "44 US", "epoque": "2003", "couleur": "noir", "prix": 800},
-    {"ref": "11248984774", "type": "Perfecto", "nom": "Perfecto 118L, version longue", "detail": "Vachette naked noire, teinte dans la masse, qui se patine en vieillissant. Le L ajoute de la longueur au corps.", "taille": "46 US", "epoque": "vintage", "couleur": "noir", "prix": 410},
-    {"ref": "11063483820", "type": "Perfecto", "nom": "Perfecto 118", "detail": "Vachette naked noire, étiquette « Crafted with Pride in U.S.A. », ticket de poche lisible.", "taille": "38 US", "epoque": "années 80-90", "couleur": "noir", "prix": 380},
-    {"ref": "11048659962", "type": "Perfecto", "nom": "Perfecto 618/118", "detail": "Le double rider de Schott en cuir noir, coupe des années 80.", "taille": "46 US", "epoque": "années 80", "couleur": "noir", "prix": 350},
-    {"ref": "10910689886", "type": "Blouson", "nom": "Blouson 693 cuir noir", "detail": "Col chemise, zip central, doublure moumoute amovible.", "taille": "50 US", "epoque": "vintage", "couleur": "noir", "prix": 260},
-    {"ref": "11259261920", "type": "Caban", "nom": "Caban cuir 140", "detail": "La version cuir du caban marin, étiquette U.S. 740N Pea Jacket, boutons à ancre.", "taille": "40 US", "epoque": "vintage", "couleur": "noir", "prix": 230},
-    {"ref": "10593653453", "type": "Perfecto", "nom": "Perfecto femme 116WJ", "detail": "Biker femme en vachette noire avec ceinture, ticket 116WJ.", "taille": "16 US", "epoque": "vintage", "couleur": "noir", "prix": 230},
-    {"ref": "10910148538", "type": "Blouson", "nom": "Barn coat 154 cuir marron", "detail": "Veste longue en cuir marron, col plus foncé, grandes poches à rabat.", "taille": "44 US", "epoque": "années 80-90", "couleur": "marron", "prix": 220},
-    {"ref": "11258075281", "type": "Aviateur", "nom": "Blouson aviateur 184SM A-2", "detail": "Le blouson de vol de Schott, modèle lancé en 1977. Cuir marron foncé.", "taille": "50 US", "epoque": "années 80-90", "couleur": "marron foncé", "prix": 190},
-    {"ref": "10910808990", "type": "Aviateur", "nom": "Blouson aviateur 184SM A-2", "detail": "Coupe courte, poches à rabat, bords-côtes. Cuir marron patiné.", "taille": "50 US", "epoque": "années 80-90", "couleur": "marron", "prix": 140},
-    {"ref": "10993759811", "type": "Doudoune", "nom": "Doudoune 126 cuir noir", "detail": "Cuir noir garni de duvet d'oie, manches amovibles : blouson ou gilet.", "taille": "50 US", "epoque": "années 80-90", "couleur": "noir", "prix": 130},
-    {"ref": "11224433031", "type": "Duffle-coat", "nom": "Duffle-coat en laine", "detail": "Laine bleu marine presque noir, capuche amovible.", "taille": "44 US", "epoque": "vintage", "couleur": "marine", "prix": 85},
-    {"ref": "11112078970", "type": "Duffle-coat", "nom": "Duffle-coat Montgomery", "detail": "Laine noire épaisse, brandebourgs, étiquette « Crafted with Pride in U.S.A. ».", "taille": "44 US", "epoque": "vintage", "couleur": "noir", "prix": 70}
-  ]
+ "maj": "2026-12-21",
+ "note": "Rafraîchi par : python3 -I ~/KINKIN_OS/atelier/scripts/site_vitrine.py rafraichir (Bleam). titre = titre Vinted exact, sert à suivre la pièce après republication. img = nom des photos.",
+ "pieces": [
+  {
+   "ref": "10581823231",
+   "type": "Perfecto",
+   "nom": "Perfecto 1928 D-pocket, édition des 75 ans",
+   "detail": "Réplique du premier Perfecto, sortie en 2003. Série de 1 500 pièces, numéro 327 frappé dans le cuir. Vachette naked noire.",
+   "taille": "44 US",
+   "epoque": "2003",
+   "couleur": "noir",
+   "prix": 800,
+   "titre": "Perfecto Schott 1928 D-pocket 75th anniversary limited edition cuir noir 44 US Made in USA biker",
+   "img": "10581823231"
+  },
+  {
+   "ref": "11248984774",
+   "type": "Perfecto",
+   "nom": "Perfecto 118L, version longue",
+   "detail": "Vachette naked noire, teinte dans la masse, qui se patine en vieillissant. Le L ajoute de la longueur au corps.",
+   "taille": "46 US",
+   "epoque": "vintage",
+   "couleur": "noir",
+   "prix": 410,
+   "titre": "Blouson Schott Perfecto 118L long cuir noir 46 US vintage Made in USA double rider biker",
+   "img": "11248984774"
+  },
+  {
+   "ref": "11063483820",
+   "type": "Perfecto",
+   "nom": "Perfecto 118",
+   "detail": "Vachette naked noire, étiquette « Crafted with Pride in U.S.A. », ticket de poche lisible.",
+   "taille": "38 US",
+   "epoque": "années 80-90",
+   "couleur": "noir",
+   "prix": 380,
+   "titre": "Blouson Schott Perfecto 118 cuir noir 38 US vintage années 80-90 Made in USA double rider",
+   "img": "11063483820"
+  },
+  {
+   "ref": "11048659962",
+   "type": "Perfecto",
+   "nom": "Perfecto 618/118",
+   "detail": "Le double rider de Schott en cuir noir, coupe des années 80.",
+   "taille": "46 US",
+   "epoque": "années 80",
+   "couleur": "noir",
+   "prix": 350,
+   "titre": "Blouson Schott Perfecto 618/118 cuir noir 46 US vintage années 80 Made in USA biker jacket",
+   "img": "11048659962"
+  },
+  {
+   "ref": "10910689886",
+   "type": "Blouson",
+   "nom": "Blouson 693 cuir noir",
+   "detail": "Col chemise, zip central, doublure moumoute amovible.",
+   "taille": "50 US",
+   "epoque": "vintage",
+   "couleur": "noir",
+   "prix": 260,
+   "titre": "Schott 693 blouson cuir noir 50 US Made in USA doublure moumoute amovible",
+   "img": "10910689886"
+  },
+  {
+   "ref": "11259261920",
+   "type": "Caban",
+   "nom": "Caban cuir 140",
+   "detail": "La version cuir du caban marin, étiquette U.S. 740N Pea Jacket, boutons à ancre.",
+   "taille": "40 US",
+   "epoque": "vintage",
+   "couleur": "noir",
+   "prix": 230,
+   "titre": "Schott 140 / 740N caban cuir noir vintage 40 US Made in USA leather pea coat",
+   "img": "11259261920"
+  },
+  {
+   "ref": "10593653453",
+   "type": "Perfecto",
+   "nom": "Perfecto femme 116WJ",
+   "detail": "Biker femme en vachette noire avec ceinture, ticket 116WJ.",
+   "taille": "16 US",
+   "epoque": "vintage",
+   "couleur": "noir",
+   "prix": 230,
+   "titre": "Schott Perfecto 116WJ blouson biker femme cuir noir Made in USA taille 16 US ceinture",
+   "img": "10593653453"
+  },
+  {
+   "ref": "10910148538",
+   "type": "Blouson",
+   "nom": "Barn coat 154 cuir marron",
+   "detail": "Veste longue en cuir marron, col plus foncé, grandes poches à rabat.",
+   "taille": "44 US",
+   "epoque": "années 80-90",
+   "couleur": "marron",
+   "prix": 220,
+   "titre": "Schott Barn Coat 154 blouson cuir homme marron taille 44 US années 80-90 Made in USA",
+   "img": "10910148538"
+  },
+  {
+   "ref": "11258075281",
+   "type": "Aviateur",
+   "nom": "Blouson aviateur 184SM A-2",
+   "detail": "Le blouson de vol de Schott, modèle lancé en 1977. Cuir marron foncé.",
+   "taille": "50 US",
+   "epoque": "années 80-90",
+   "couleur": "marron foncé",
+   "prix": 190,
+   "titre": "Schott 184SM blouson aviateur cuir marron foncé vintage 80-90 50 US Made in USA A-2",
+   "img": "11258075281"
+  },
+  {
+   "ref": "10910808990",
+   "type": "Aviateur",
+   "nom": "Blouson aviateur 184SM A-2",
+   "detail": "Coupe courte, poches à rabat, bords-côtes. Cuir marron patiné.",
+   "taille": "50 US",
+   "epoque": "années 80-90",
+   "couleur": "marron",
+   "prix": 140,
+   "titre": "Blouson Schott 184SM A-2 flight jacket cuir marron 50 US années 80-90 vintage",
+   "img": "10910808990"
+  },
+  {
+   "ref": "10993759811",
+   "type": "Doudoune",
+   "nom": "Doudoune 126 cuir noir",
+   "detail": "Cuir noir et nylon, garnie de duvet d'oie, manches amovibles : blouson ou gilet.",
+   "taille": "50 US",
+   "epoque": "années 80-90",
+   "couleur": "noir",
+   "prix": 130,
+   "titre": "Doudoune Schott 126 cuir noir duvet d'oie manches amovibles 50 US années 80-90 Made in USA",
+   "img": "10993759811"
+  },
+  {
+   "ref": "11224433031",
+   "type": "Duffle-coat",
+   "nom": "Duffle-coat en laine",
+   "detail": "Laine bleu marine presque noir, capuche amovible.",
+   "taille": "44 US",
+   "epoque": "vintage",
+   "couleur": "marine",
+   "prix": 85,
+   "titre": "Duffle coat Schott laine bleu marine foncé noir 44 US vintage Made in USA capuche amovible",
+   "img": "11224433031"
+  },
+  {
+   "ref": "11112078970",
+   "type": "Duffle-coat",
+   "nom": "Duffle-coat Montgomery",
+   "detail": "Laine noire épaisse, brandebourgs, étiquette « Crafted with Pride in U.S.A. ».",
+   "taille": "44 US",
+   "epoque": "vintage",
+   "couleur": "noir",
+   "prix": 70,
+   "titre": "Duffle coat Schott Montgomery 44 US noir laine brandebourgs Made in USA",
+   "img": "11112078970"
+  }
+ ],
+ "exclus_titre": [
+  "teddy",
+  "LC"
+ ],
+ "vendues": [
+  {
+   "nom": "Caban cuir 140",
+   "taille": "40 US",
+   "img": "11238780038",
+   "vendu_le": "2026-12-18",
+   "titre": "Schott 140 / 740N caban cuir noir 40 US vintage Made in USA pea coat homme"
+  },
+  {
+   "nom": "Perfecto 106",
+   "taille": "42 US",
+   "img": "11063383752",
+   "vendu_le": "2026-12-17",
+   "titre": "Blouson Schott Perfecto 106 cuir noir 42 US coupe courte vintage Made in USA double rider"
+  },
+  {
+   "nom": "Perfecto 115 marron",
+   "taille": "48 US",
+   "img": "10705984666",
+   "vendu_le": "2026-12-17",
+   "titre": "Schott Perfecto 115 blouson moto cuir vachette marron 48 US vintage patiné lacets Made in USA"
+  },
+  {
+   "nom": "Caban cuir 140",
+   "taille": "50 US",
+   "img": "10970659819",
+   "vendu_le": "2026-12-14",
+   "titre": "Schott 140 / 740N caban cuir noir 50 US vintage années 90 Made in USA pea coat homme"
+  },
+  {
+   "nom": "Perfecto 118J",
+   "taille": "48 US",
+   "img": "11166687507",
+   "vendu_le": "2026-12-12",
+   "titre": "Schott Perfecto 118J blouson moto cuir noir 48 US vintage Made in USA double rider biker"
+  },
+  {
+   "nom": "Perfecto 615 à lacets",
+   "taille": "48 US",
+   "img": "10572186307",
+   "vendu_le": "2026-12-07",
+   "titre": "Schott Perfecto 615 laçage latéral blouson cuir noir homme 48 US vintage Made in USA biker"
+  },
+  {
+   "nom": "Perfecto 618",
+   "taille": "44 US",
+   "img": "11074950873",
+   "vendu_le": "2026-12-04",
+   "titre": "Blouson Schott Perfecto 618 cuir noir 44 US (L) années 90-2000 Made in USA double rider mixte"
+  },
+  {
+   "nom": "Caban 740N en laine",
+   "taille": "38 US",
+   "img": "11063579645",
+   "vendu_le": "2026-12-03",
+   "titre": "Caban Schott U.S. 740N pea jacket laine melton noir homme 38 US (S) quasi neuf Made in USA pea coat"
+  }
+ ]
 }
