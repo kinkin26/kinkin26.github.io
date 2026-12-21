@@ -1,6 +1,7 @@
 {
- "_note": "Avis RÉELS recopiés mot pour mot (texte d'origine non retouché ; traduction ajoutée à part et signalée) depuis les pages publiques, relevé du 21/12/2026 19:4x par la session Site, demande de Quentin 19:35 (« c'est des vrais avis »). Avis d'acheteur sur Quentin (« acheteur sympathique », « paiement rapide ») exclus. Mois = approximation de la date relative affichée par Vinted (« il y a 2 semaines »). Pseudo raccourci aux premières lettres. Aucun balisage AggregateRating (règle Google : « Don't aggregate reviews or ratings from other websites »). Ne jamais inventer.",
+ "_note": "Avis RÉELS recopiés mot pour mot (texte d'origine non retouché ; traduction ajoutée à part et signalée), relevé COMPLET du 21/12/2026 21:3x : les 789 évaluations de membres (473 kinkin26 + 316 qc1982) lues par l'API publique du profil, ouverte dans le navigateur ; notes : 779 à 5 étoiles, 8 à 4, 1 à 2, 1 à 1. Choix : les plus parlants (qualité, emballage, conformité aux photos, rapidité, conseil, clients qui reviennent : 11 acheteurs ont acheté deux fois). Exclus : avis sur Quentin acheteur ; avis négatifs (lisibles sur les profils). Date exacte (created_at de l'API). Pseudo raccourci. Aucun AggregateRating (règle Google).",
  "releve": "2026-12-21",
+ "revenants": 11,
  "sources": [
   {
    "nom": "Vinted kinkin26",
@@ -33,200 +34,287 @@
  ],
  "avis": [
   {
-   "qui": "max.",
-   "quand": "décembre 2026",
-   "texte": "Tout s’est très bien passé, de la réactivité par message à l’envoi rapide et soigné. L’article correspond parfaitement à la description.",
+   "qui": "cer.",
+   "date": "2026-09-30",
+   "quand": "septembre 2026",
+   "texte": "Très satisfait de mon achat. Le caban Schott 740N est exactement ce que je cherchais : taille conforme et en parfait état, très propre. Colis soigneusement emballé, envoi rapide et livraison dans les temps. Vendeur sérieux et honnête, je recommande sans hésiter.",
    "source": "Vinted",
    "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
+   "theme": "qualité",
    "accueil": true
   },
   {
-   "qui": "sun.",
-   "quand": "décembre 2026",
-   "texte": "Parfait ! L’article est conforme à mes attentes. Vendeur sérieux et arrangeant, réponds rapidement aux messages. Je recommande !",
+   "qui": "hor.",
+   "date": "2026-05-30",
+   "quand": "mai 2026",
+   "texte": "Veste en parfait état , envoie rapide et bien sécurisé, housse de protection en très bonne condition et mousse de protection de cintre inclus, je recommande vendeur excellent !",
    "source": "Vinted",
    "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
+   "theme": "emballage",
    "accueil": true
   },
   {
-   "qui": "flo.",
-   "quand": "décembre 2026",
-   "texte": "Contact agréable, envoi rapide avec emballage soigneux et article qui correspond parfaitement à l’offre. Je recommande ! Merci à vous",
+   "qui": "nou.",
+   "date": "2024-12-17",
+   "quand": "décembre 2024",
+   "texte": "vendeur au top, très bonne communication, Envoi rapide et soigné. article exactement comme décrit et nombreuses photos. je recommande vivement 👍🏻",
+   "source": "Vinted",
+   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
+   "theme": "conformité",
+   "accueil": true
+  },
+  {
+   "qui": "hei.",
+   "date": "2024-12-12",
+   "quand": "décembre 2024",
+   "texte": "Erstmal freundlichster und zuvorkommendster Verkäufer den ich hier jemals kennengelernt habe. Super Auskunft, super Beratung und Top Ware. Auch wenn es Probleme mit der Ware gibt oder sie doch Anders ausfällt als gedacht lässt der Verkäufer mit sich reden. Auf jeden Fall nur zu empfehlen 11/10",
    "source": "Vinted",
    "lien": "https://www.vinted.fr/member/231652647?tab=feedback",
-   "accueil": true
-  },
-  {
-   "qui": "adh.",
-   "quand": "décembre 2026",
-   "texte": "Veste superbe, très bon état. Je suis très content de mon achat!",
-   "source": "eBay, achat vérifié",
-   "lien": "https://www.ebay.fr/fdbk/feedback_profile/kinkinvintage?filter=feedback_page:RECEIVED_AS_SELLER",
-   "accueil": true
-  },
-  {
-   "qui": "cla.",
-   "quand": "novembre 2026",
-   "texte": "Absolument parfait 👍 Excellente communication Article d’excellente qualité Merciiiii",
-   "source": "Vinted",
-   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
-   "accueil": true
-  },
-  {
-   "qui": "evb.",
-   "quand": "décembre 2026",
-   "texte": "absolutely fabulous!! would have given 6 stars.",
-   "source": "Vinted",
-   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
+   "theme": "conseil",
    "accueil": true,
-   "trad": "absolument fabuleux !! j’aurais mis 6 étoiles."
-  },
-  {
-   "qui": "tes.",
-   "quand": "décembre 2026",
-   "texte": "Parfait rien à dire ! Envoie rapide Excellente communication Article de qualité Mercii beaucoup ✨",
-   "source": "Vinted",
-   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
-   "accueil": false
-  },
-  {
-   "qui": "hoo.",
-   "quand": "décembre 2026",
-   "texte": "Rien à dire personne sérieuse et très aimable!!! Je recommande !",
-   "source": "Vinted",
-   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
-   "accueil": false
-  },
-  {
-   "qui": "bou.",
-   "quand": "décembre 2026",
-   "texte": "Transaction parfaite, attentif à l'emballage👌",
-   "source": "Vinted",
-   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
-   "accueil": false
-  },
-  {
-   "qui": "ali.",
-   "quand": "décembre 2026",
-   "texte": "Venditore professionale. Ottimo acquisto!!! Grazie!!!",
-   "source": "Vinted",
-   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
-   "accueil": false,
-   "trad": "Vendeur professionnel. Excellent achat !!! Merci !!!"
-  },
-  {
-   "qui": "pao.",
-   "quand": "novembre 2026",
-   "texte": "Davvero un giaccone interessante e ben tenuto e confezionato. Complimenti al venditore…",
-   "source": "Vinted",
-   "lien": "https://www.vinted.fr/member/231652647?tab=feedback",
-   "accueil": false,
-   "trad": "Vraiment un blouson intéressant, bien entretenu et bien emballé. Bravo au vendeur…"
-  },
-  {
-   "qui": "jp7.",
-   "quand": "novembre 2026",
-   "texte": "Rien à redire, parfait du début à la fin.",
-   "source": "Vinted",
-   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
-   "accueil": false
-  },
-  {
-   "qui": "lor.",
-   "quand": "novembre 2026",
-   "texte": "Le vendeur est extrêmement réactif et fait preuve d'une excellente communication.",
-   "source": "Vinted",
-   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
-   "accueil": false
-  },
-  {
-   "qui": "yoy.",
-   "quand": "novembre 2026",
-   "texte": "Top rien a dire Produit conforme Envois rapide et très pro",
-   "source": "Vinted",
-   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
-   "accueil": false
-  },
-  {
-   "qui": "spe.",
-   "quand": "novembre 2026",
-   "texte": "Tutti perfetto, venditore gentile e disponibile sempre, un piacere fare affari con lui!",
-   "source": "Vinted",
-   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
-   "accueil": false,
-   "trad": "Tout parfait, vendeur gentil et toujours disponible, un plaisir de faire affaire avec lui !"
-  },
-  {
-   "qui": "sno.",
-   "quand": "novembre 2026",
-   "texte": "Super ! Article Oldschool de super qualité !",
-   "source": "Vinted",
-   "lien": "https://www.vinted.fr/member/231652647?tab=feedback",
-   "accueil": false
-  },
-  {
-   "qui": "lou.",
-   "quand": "novembre 2026",
-   "texte": "Veste en excellent état !",
-   "source": "Vinted",
-   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
-   "accueil": false
-  },
-  {
-   "qui": "phv.",
-   "quand": "novembre 2026",
-   "texte": "Article conforme. Expédition immédiate, je recommande",
-   "source": "Vinted",
-   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
-   "accueil": false
-  },
-  {
-   "qui": "mal.",
-   "quand": "novembre 2026",
-   "texte": "Rapide, efficace vendeur parfait !",
-   "source": "Vinted",
-   "lien": "https://www.vinted.fr/member/231652647?tab=feedback",
-   "accueil": false
+   "trad": "D'abord, le vendeur le plus aimable et le plus prévenant que j'aie jamais rencontré ici. Super renseignements, super conseils et marchandise top. Même s'il y a un problème avec l'article ou qu'il taille autrement que prévu, le vendeur est ouvert à la discussion. À recommander sans hésiter, 11/10"
   },
   {
    "qui": "gol.",
+   "date": "2026-11-12",
    "quand": "novembre 2026",
-   "texte": "Na een zeer vlotte en perfecte communicatie mooie deal gekregen. Prachtige vintage Chevignon bomber zeer goeie prijs en snel geleverd. Top! Super service! Grtz G",
+   "texte": "Na een zeer vlotte en perfecte communicatie mooie deal gekregen. Prachtige vintage Chevignon bomber zeer goeie prijs en snel geleverd.  Top! Super service!   Grtz G",
    "source": "Vinted",
    "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
-   "accueil": false,
-   "trad": "Après une communication très fluide et parfaite, une belle affaire. Magnifique bomber Chevignon vintage, très bon prix et livré vite. Top ! Super service !"
+   "theme": "revient",
+   "accueil": true,
+   "trad": "Après une communication très fluide et parfaite, une belle affaire. Magnifique bomber Chevignon vintage, très bon prix et livré vite. Top ! Super service ! Salutations, G",
+   "revient": "2e achat (le 1er en mars 2025)"
   },
   {
-   "qui": "jmp.",
-   "quand": "octobre 2026",
-   "texte": "exactement ce que je cherchais!!!!",
+   "qui": "max.",
+   "date": "2026-12-14",
+   "quand": "décembre 2026",
+   "texte": "Tout s’est très bien passé, de la réactivité par message à l’envoi rapide et soigné.  L’article correspond parfaitement à la description.",
    "source": "Vinted",
    "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
+   "theme": "rapidité",
+   "accueil": true
+  },
+  {
+   "qui": "til.",
+   "date": "2024-12-13",
+   "quand": "décembre 2024",
+   "texte": "Rundum perfekt, sehr schnelle und unkomplizierte Lieferung, unfassbar gepflegte und der ausführlichen Beschreibung entsprechende Ware, merci 🙏🌞",
+   "source": "Vinted",
+   "lien": "https://www.vinted.fr/member/231652647?tab=feedback",
+   "theme": "qualité",
+   "accueil": false,
+   "trad": "Parfait sur toute la ligne, livraison très rapide et sans souci, un article incroyablement bien entretenu et conforme à la description détaillée, merci 🙏🌞"
+  },
+  {
+   "qui": "san.",
+   "date": "2026-10-16",
+   "quand": "octobre 2026",
+   "texte": "Envoi très rapide et soigné, une pièce sublime. Je recommande pour son professionnalisme 🙌🏼",
+   "source": "Vinted",
+   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
+   "theme": "qualité",
+   "accueil": false
+  },
+  {
+   "qui": "ann.",
+   "date": "2024-12-11",
+   "quand": "décembre 2024",
+   "texte": "Article conforme à la description, emballage soigné, envoi ultra rapide, excellente communication. Je recommande sans aucune réserve.",
+   "source": "Vinted",
+   "lien": "https://www.vinted.fr/member/231652647?tab=feedback",
+   "theme": "emballage",
+   "accueil": false
+  },
+  {
+   "qui": "180.",
+   "date": "2025-09-08",
+   "quand": "septembre 2025",
+   "texte": "La giacca è meravigliosa e l’imballo è stato fatto con estrema cura ringrazio e consiglio vivamente questo venditore!",
+   "source": "Vinted",
+   "lien": "https://www.vinted.fr/member/231652647?tab=feedback",
+   "theme": "emballage",
+   "accueil": false,
+   "trad": "La veste est merveilleuse et l'emballage a été fait avec un soin extrême, je remercie et recommande vivement ce vendeur !"
+  },
+  {
+   "qui": "cri.",
+   "date": "2024-12-18",
+   "quand": "décembre 2024",
+   "texte": "Tout était parfait : échange pour la vente, rapide envoi, vêtement fidèle aux photos",
+   "source": "Vinted",
+   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
+   "theme": "conformité",
+   "accueil": false
+  },
+  {
+   "qui": "erw.",
+   "date": "2026-01-16",
+   "quand": "janvier 2026",
+   "texte": "Correspond aux photos et à la description  et très bien entretenu ! Bonne réactivité du vendeur",
+   "source": "Vinted",
+   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
+   "theme": "conformité",
+   "accueil": false
+  },
+  {
+   "qui": "cla.",
+   "date": "2024-10-28",
+   "quand": "octobre 2024",
+   "texte": "Reçu l'article rapidement qui correspondait parfaitement aux photos et à l'annonce  vendeur sérieux et gentil  je recommande 👍",
+   "source": "Vinted",
+   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
+   "theme": "conformité",
+   "accueil": false
+  },
+  {
+   "qui": "kow.",
+   "date": "2024-12-24",
+   "quand": "décembre 2024",
+   "texte": "perfect, one of my best buys on vinted, thank you",
+   "source": "Vinted",
+   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
+   "theme": "revient",
+   "accueil": false,
+   "trad": "parfait, un de mes meilleurs achats sur Vinted, merci",
+   "revient": "2e achat en décembre 2024"
+  },
+  {
+   "qui": "bru.",
+   "date": "2026-09-24",
+   "quand": "septembre 2026",
+   "texte": "Impeccable !! rapide et transaction parfaite",
+   "source": "Vinted",
+   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
+   "theme": "revient",
+   "accueil": false,
+   "revient": "2e achat (le 1er, une surchemise, en mars 2026)"
+  },
+  {
+   "qui": "mon.",
+   "date": "2025-04-22",
+   "quand": "avril 2025",
+   "texte": "Parfait et pièce superbe",
+   "source": "Vinted",
+   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
+   "theme": "revient",
+   "accueil": false,
+   "revient": "2e achat (le 1er en mars 2025)"
+  },
+  {
+   "qui": "zgu.",
+   "date": "2025-11-15",
+   "quand": "novembre 2025",
+   "texte": "Je recommande ce vendeur. Très reactif et cuir impeccable.",
+   "source": "Vinted",
+   "lien": "https://www.vinted.fr/member/231652647?tab=feedback",
+   "theme": "qualité",
+   "accueil": false
+  },
+  {
+   "qui": "sat.",
+   "date": "2025-11-09",
+   "quand": "novembre 2025",
+   "texte": "Un grand merci pour votre sérieux et votre gentillesse.  Ce cuir Chevignon est parfait 🙌",
+   "source": "Vinted",
+   "lien": "https://www.vinted.fr/member/231652647?tab=feedback",
+   "theme": "revient",
+   "accueil": false,
+   "revient": "2e achat (le 1er en décembre 2024)"
+  },
+  {
+   "qui": "spa.",
+   "date": "2025-02-09",
+   "quand": "février 2025",
+   "texte": "Eine wirklich schöne Lederjacke von Schott! Ich bin begeistert 😊😊",
+   "source": "Vinted",
+   "lien": "https://www.vinted.fr/member/231652647?tab=feedback",
+   "theme": "qualité",
+   "accueil": false,
+   "trad": "Un blouson en cuir Schott vraiment beau ! Je suis ravi 😊😊"
+  },
+  {
+   "qui": "fra.",
+   "date": "2026-10-13",
+   "quand": "octobre 2026",
+   "texte": "Venditore serio e disponibile. Articolo vintage in condizioni perfette e ottimo rapporto qualità prezzo.",
+   "source": "Vinted",
+   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
+   "theme": "qualité",
+   "accueil": false,
+   "trad": "Vendeur sérieux et disponible. Article vintage en parfait état et excellent rapport qualité-prix."
+  },
+  {
+   "qui": "gil.",
+   "date": "2026-08-19",
+   "quand": "août 2026",
+   "texte": "Nickel! 👌🏻  Conforme à la description, envoi rapide et parfaitement emballé, en résumé : parfait!",
+   "source": "Vinted",
+   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
+   "theme": "emballage",
+   "accueil": false
+  },
+  {
+   "qui": "zwa.",
+   "date": "2025-10-03",
+   "quand": "octobre 2025",
+   "texte": "Perfect item and perfect packaging! Quick as well",
+   "source": "Vinted",
+   "lien": "https://www.vinted.fr/member/231652647?tab=feedback",
+   "theme": "emballage",
+   "accueil": false,
+   "trad": "Article parfait et emballage parfait ! Rapide en plus"
+  },
+  {
+   "qui": "muk.",
+   "date": "2024-10-15",
+   "quand": "octobre 2024",
+   "texte": "je la porte tout les jours, elle me va plutôt bien, je suis satisfait, en plus elle protège super bien de la pluie 👑",
+   "source": "Vinted",
+   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
+   "theme": "qualité",
+   "accueil": false
+  },
+  {
+   "qui": "coe.",
+   "date": "2025-08-29",
+   "quand": "août 2025",
+   "texte": "Blouson impeccable. Quentin est un vendeur très honnête. Je recommande !",
+   "source": "Vinted",
+   "lien": "https://www.vinted.fr/member/231652647?tab=feedback",
+   "theme": "qualité",
    "accueil": false
   },
   {
    "qui": "ben.",
-   "quand": "octobre 2026",
-   "texte": "Super qualité et super suivi de la commande 👍",
-   "source": "Vinted",
-   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
-   "accueil": false
-  },
-  {
-   "qui": "fab.",
-   "quand": "octobre 2026",
-   "texte": "Très sérieux et rapide. Je recommande.",
-   "source": "Vinted",
-   "lien": "https://www.vinted.fr/member/18384941?tab=feedback",
-   "accueil": false
-  },
-  {
-   "qui": "llo.",
-   "quand": "octobre 2026",
-   "texte": "Article conforme à sa description. Bonne expérience d’achat!",
+   "date": "2024-11-13",
+   "quand": "novembre 2024",
+   "texte": "really fast shipping!  he has a good understanding and is open for price suggestions. and was really helpful with problems. I would buy here again!   thank you.",
    "source": "Vinted",
    "lien": "https://www.vinted.fr/member/231652647?tab=feedback",
+   "theme": "conseil",
+   "accueil": false,
+   "trad": "expédition vraiment rapide ! il est compréhensif et ouvert aux propositions de prix, et vraiment serviable en cas de problème. J'achèterais encore ici ! merci."
+  },
+  {
+   "qui": "flo.",
+   "date": "2026-12-13",
+   "quand": "décembre 2026",
+   "texte": "Contact agréable, envoi rapide avec emballage soigneux et article qui correspond parfaitement à l’offre. Je recommande ! Merci à vous",
+   "source": "Vinted",
+   "lien": "https://www.vinted.fr/member/231652647?tab=feedback",
+   "theme": "emballage",
+   "accueil": false
+  },
+  {
+   "qui": "adh.",
+   "date": "2026-12-01",
+   "quand": "décembre 2026",
+   "texte": "Veste superbe, très bon état. Je suis très content de mon achat!",
+   "source": "eBay, achat vérifié",
+   "lien": "https://www.ebay.fr/fdbk/feedback_profile/kinkinvintage?filter=feedback_page:RECEIVED_AS_SELLER",
+   "theme": "qualité",
    "accueil": false
   }
  ]
