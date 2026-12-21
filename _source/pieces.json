@@ -75,18 +75,6 @@
    "img": "11259261920"
   },
   {
-   "ref": "10593653453",
-   "type": "Perfecto",
-   "nom": "Perfecto femme 116WJ",
-   "detail": "Biker femme en vachette noire avec ceinture, ticket 116WJ.",
-   "taille": "16 US",
-   "epoque": "vintage",
-   "couleur": "noir",
-   "prix": 230,
-   "titre": "Schott Perfecto 116WJ blouson biker femme cuir noir Made in USA taille 16 US ceinture",
-   "img": "10593653453"
-  },
-  {
    "ref": "10910148538",
    "type": "Blouson",
    "nom": "Barn coat 154 cuir marron",
@@ -227,5 +215,19 @@
   "source": "_MISSION/MUSE/portee_rue_184SM/ia_rue_184SM_v2_chatgpt.jpg",
   "note": "générée par IA (ChatGPT) depuis les vraies photos, validée par le chef 21/12 16:28 ; mention IA obligatoire"
  },
- "hero": "10581823231"
+ "hero": "10581823231",
+ "retirees": [
+  {
+   "ref": "10593653453",
+   "type": "Perfecto",
+   "nom": "Perfecto femme 116WJ",
+   "detail": "Biker femme en vachette noire avec ceinture, ticket 116WJ.",
+   "taille": "16 US",
+   "epoque": "vintage",
+   "couleur": "noir",
+   "prix": 230,
+   "titre": "Schott Perfecto 116WJ blouson biker femme cuir noir Made in USA taille 16 US ceinture",
+   "img": "10593653453"
+  }
+ ]
 }
