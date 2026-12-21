@@ -61,14 +61,15 @@ nav a:hover{color:var(--encre)}nav a:hover::after{transform:scaleX(1)}
 .bt.trait:hover{background:var(--encre);color:var(--creme)}
 .mur{position:relative;width:100%;max-width:560px;justify-self:end}
 .mur img{aspect-ratio:4/5;object-fit:cover;width:100%;border-radius:2px}
-.mur figcaption{display:flex;justify-content:space-between;gap:12px;margin-top:12px;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--doux)}
+.mur figcaption a{color:var(--bordeaux);text-decoration:none;font-weight:600}.mur figcaption a:hover{text-decoration:underline}.mur .ia{text-transform:none;letter-spacing:.02em;font-style:italic;font-family:var(--serif);font-size:13px}
+.mur figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;margin-top:12px;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--doux)}
 .chiffres{padding-block:0}
 .chiffres .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--trait);border-bottom:1px solid var(--trait)}
 .chiffres div{padding:30px 22px 28px;border-left:1px solid var(--trait)}
 .chiffres div:first-child{border-left:0;padding-left:0}
 .chiffres b{display:block;font:400 clamp(34px,4vw,50px)/1 var(--serif);color:var(--bordeaux);margin-bottom:8px}
 .chiffres span{font-size:14px;color:var(--doux);display:block;max-width:22ch}
-@media(max-width:560px){.chiffres b{font-size:30px}.chiffres div{padding:24px 12px 22px}.mur figcaption span+span{display:none}}
+@media(max-width:560px){.chiffres b{font-size:30px}.chiffres div{padding:24px 12px 22px}}
 @media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}.mur{max-width:520px;justify-self:center}.chiffres .in{grid-template-columns:repeat(2,minmax(0,1fr))}.chiffres div:nth-child(3){border-left:0;padding-left:0}.chiffres div:nth-child(n+3){border-top:1px solid var(--trait)}}
 .tete{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 32px;margin-bottom:34px}
 .tete h2{margin:0}
@@ -178,8 +179,8 @@ footer a{color:#e6d8c4;text-underline-offset:3px}
 </div>
 </div>
 <figure class="mur" style="margin:0">
-<img src="/img/{{HERO}}-800.webp" srcset="/img/{{HERO}}-480.webp 480w, /img/{{HERO}}-800.webp 800w" sizes="(max-width: 760px) 340px, 44vw" width="800" height="1067" alt="{{HERO_ALT}}" fetchpriority="high">
-<figcaption><span>{{HERO_NOM}}</span><span>Made in USA</span></figcaption>
+<img src="/img/{{HERO}}-800.webp" srcset="/img/{{HERO}}-480.webp 480w, /img/{{HERO}}-800.webp 800w" sizes="(max-width: 760px) 340px, 44vw" width="800" height="{{HERO_H}}" alt="{{HERO_ALT}}" fetchpriority="high">
+<figcaption>{{HERO_LEGENDE}}</figcaption>
 </figure>
 </div>
 </section>
