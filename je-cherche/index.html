@@ -69,11 +69,12 @@ button[disabled]{opacity:.6;cursor:wait}
 <div class="merci" id="merci" role="status" tabindex="-1"><h2>Merci, c'est noté.</h2><p>Nous vous écrivons dès qu'une pièce correspond. En attendant, nos pièces en vente sont sur <a href="/">l'accueil</a> et sur <a href="https://www.vinted.fr/member/18384941" rel="noopener">Vinted</a>.</p></div>
 <p class="note">Gratuit et sans engagement. Votre demande nous parvient par e-mail via le service FormSubmit ; elle sert seulement à cette recherche, n'est ni vendue ni partagée. <a href="/mentions-legales.html">Mentions légales</a>.</p>
 </main>
-<script>(function(){var f=document.getElementById('demande'),m=document.getElementById('merci');function ok(){f.style.display='none';m.style.display='block';m.focus();if(window.umami)umami.track('recherche-envoyee')}
+<script>(function(){var f=document.getElementById('demande'),m=document.getElementById('merci');function ok(){f.style.display='none';m.style.display='block';m.focus();if(window.umami)umami.track('recherche-envoyee');if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'recherche-envoyee',event:true})}
 if(/[?&]merci=1/.test(location.search))ok();
 f.addEventListener('submit',function(e){if(!window.fetch)return;e.preventDefault();var b=f.querySelector('button');b.disabled=true;b.textContent='Envoi…';
 fetch(f.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)}).then(function(r){return r.json()}).then(function(j){if(String(j.success)==='true')ok();else throw 0}).catch(function(){f.submit()})})})()</script>
 <script defer src="https://stats.srv1631693.hstgr.cloud/script.js" data-website-id="70717b8f-e4e3-4f1a-9be2-9932582f2755" data-domains="kinkinvintage.fr"></script>
-<script>document.addEventListener("click",e=>{const a=e.target.closest("a[data-sortie]");if(a&&window.umami)umami.track("sortie-"+a.dataset.sortie)});</script>
+<script data-goatcounter="https://kinkinvintage.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>document.addEventListener("click",e=>{const a=e.target.closest("a[data-sortie]");if(!a)return;const n="sortie-"+a.dataset.sortie;if(window.umami)umami.track(n);if(window.goatcounter&&goatcounter.count)goatcounter.count({path:n,title:a.href,event:true})});</script>
 </body>
 </html>
