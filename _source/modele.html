@@ -97,6 +97,12 @@ nav a:hover{color:var(--encre)}nav a:hover::after{transform:scaleX(1)}
 .piece a.bt::after{content:"→";font-size:15px;letter-spacing:0;transition:transform .25s}
 .piece a.bt:hover::after{transform:translateX(4px)}
 .note{font-size:13.5px;color:var(--doux);margin-top:40px}
+.ambiance{background:var(--papier);border-top:1px solid var(--trait)}
+.ambiance .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:center}
+.ambiance figure{margin:0}.ambiance img{aspect-ratio:4/5;object-fit:cover;width:100%;border-radius:2px}
+.ambiance figcaption{margin-top:10px;font:italic 13px var(--serif);color:var(--doux)}
+.ambiance p{color:var(--doux);font-size:17px;margin-bottom:28px}
+@media(max-width:820px){.ambiance .in{grid-template-columns:minmax(0,1fr)}}
 #vendues{background:var(--papier);border-top:1px solid var(--trait)}
 #vendues .grille{grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr))}
 @media(max-width:560px){#vendues .grille{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 14px}#vendues h3{font-size:17px}#vendues .meta{font-size:10px;letter-spacing:.1em}}
@@ -204,6 +210,7 @@ footer a{color:#e6d8c4;text-underline-offset:3px}
 </div>
 </section>
 
+{{AMBIANCE}}
 {{VENDUES}}
 <section class="band confiance" id="confiance" aria-labelledby="t-conf">
 <div class="in">
