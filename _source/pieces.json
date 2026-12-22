@@ -12,7 +12,8 @@
    "couleur": "noir",
    "prix": 800,
    "titre": "Perfecto Schott 1928 D-pocket 75th anniversary limited edition cuir noir 44 US Made in USA biker",
-   "img": "10581823231"
+   "img": "10581823231",
+   "sauvegarde": "24f7a992"
   },
   {
    "ref": "11248984774",
@@ -24,7 +25,8 @@
    "couleur": "noir",
    "prix": 410,
    "titre": "Blouson Schott Perfecto 118L long cuir noir 46 US vintage Made in USA double rider biker",
-   "img": "11248984774"
+   "img": "11248984774",
+   "sauvegarde": "242978b4"
   },
   {
    "ref": "11063483820",
@@ -36,7 +38,8 @@
    "couleur": "noir",
    "prix": 380,
    "titre": "Blouson Schott Perfecto 118 cuir noir 38 US vintage années 80-90 Made in USA double rider",
-   "img": "11063483820"
+   "img": "11063483820",
+   "sauvegarde": "0814d6b5"
   },
   {
    "ref": "11048659962",
@@ -48,7 +51,8 @@
    "couleur": "noir",
    "prix": 350,
    "titre": "Blouson Schott Perfecto 618/118 cuir noir 46 US vintage années 80 Made in USA biker jacket",
-   "img": "11048659962"
+   "img": "11048659962",
+   "sauvegarde": "9f5dff33"
   },
   {
    "ref": "10910689886",
@@ -60,7 +64,8 @@
    "couleur": "noir",
    "prix": 260,
    "titre": "Schott 693 blouson cuir noir 50 US Made in USA doublure moumoute amovible",
-   "img": "10910689886"
+   "img": "10910689886",
+   "sauvegarde": "445396f5"
   },
   {
    "ref": "11259261920",
@@ -72,7 +77,8 @@
    "couleur": "noir",
    "prix": 230,
    "titre": "Schott 140 / 740N caban cuir noir vintage 40 US Made in USA leather pea coat",
-   "img": "11259261920"
+   "img": "11259261920",
+   "sauvegarde": "306b1898"
   },
   {
    "ref": "10910148538",
@@ -84,7 +90,8 @@
    "couleur": "marron",
    "prix": 220,
    "titre": "Schott Barn Coat 154 blouson cuir homme marron taille 44 US années 80-90 Made in USA",
-   "img": "10910148538"
+   "img": "10910148538",
+   "sauvegarde": "d9d3b4ac"
   },
   {
    "ref": "11258075281",
@@ -96,7 +103,8 @@
    "couleur": "marron foncé",
    "prix": 190,
    "titre": "Schott 184SM blouson aviateur cuir marron foncé vintage 80-90 50 US Made in USA A-2",
-   "img": "11258075281"
+   "img": "11258075281",
+   "sauvegarde": "646628ed"
   },
   {
    "ref": "10910808990",
@@ -108,7 +116,8 @@
    "couleur": "marron",
    "prix": 140,
    "titre": "Blouson Schott 184SM A-2 flight jacket cuir marron 50 US années 80-90 vintage",
-   "img": "10910808990"
+   "img": "10910808990",
+   "sauvegarde": "9de7875d"
   },
   {
    "ref": "10993759811",
@@ -120,7 +129,8 @@
    "couleur": "noir",
    "prix": 130,
    "titre": "Doudoune Schott 126 cuir noir duvet d'oie manches amovibles 50 US années 80-90 Made in USA",
-   "img": "10993759811"
+   "img": "10993759811",
+   "sauvegarde": "f8c88534"
   },
   {
    "ref": "11224433031",
@@ -132,7 +142,8 @@
    "couleur": "marine",
    "prix": 85,
    "titre": "Duffle coat Schott laine bleu marine foncé noir 44 US vintage Made in USA capuche amovible",
-   "img": "11224433031"
+   "img": "11224433031",
+   "sauvegarde": "fe62c489"
   },
   {
    "ref": "11112078970",
@@ -144,7 +155,8 @@
    "couleur": "noir",
    "prix": 70,
    "titre": "Duffle coat Schott Montgomery 44 US noir laine brandebourgs Made in USA",
-   "img": "11112078970"
+   "img": "11112078970",
+   "sauvegarde": "02aba87d"
   }
  ],
  "exclus_titre": [
@@ -227,7 +239,8 @@
    "couleur": "noir",
    "prix": 230,
    "titre": "Schott Perfecto 116WJ blouson biker femme cuir noir Made in USA taille 16 US ceinture",
-   "img": "10593653453"
+   "img": "10593653453",
+   "sauvegarde": "6c1c101e"
   }
  ]
 }
