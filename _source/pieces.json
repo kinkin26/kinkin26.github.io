@@ -16,19 +16,6 @@
    "sauvegarde": "24f7a992"
   },
   {
-   "ref": "11248984774",
-   "type": "Perfecto",
-   "nom": "Perfecto 118L, version longue",
-   "detail": "Vachette naked noire, teinte dans la masse, qui se patine en vieillissant. Le L ajoute de la longueur au corps.",
-   "taille": "46 US",
-   "epoque": "vintage",
-   "couleur": "noir",
-   "prix": 410,
-   "titre": "Blouson Schott Perfecto 118L long cuir noir 46 US vintage Made in USA double rider biker",
-   "img": "11248984774",
-   "sauvegarde": "242978b4"
-  },
-  {
    "ref": "11063483820",
    "type": "Perfecto",
    "nom": "Perfecto 118",
@@ -229,6 +216,19 @@
  },
  "hero": "10581823231",
  "retirees": [
+  {
+   "ref": "11248984774",
+   "type": "Perfecto",
+   "nom": "Perfecto 118L, version longue",
+   "detail": "Vachette naked noire, teinte dans la masse, qui se patine en vieillissant. Le L ajoute de la longueur au corps.",
+   "taille": "46 US",
+   "epoque": "vintage",
+   "couleur": "noir",
+   "prix": 410,
+   "titre": "Blouson Schott Perfecto 118L long cuir noir 46 US vintage Made in USA double rider biker",
+   "img": "11248984774",
+   "sauvegarde": "242978b4"
+  },
   {
    "ref": "10593653453",
    "type": "Perfecto",
