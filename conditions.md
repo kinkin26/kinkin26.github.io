@@ -1,5 +1,7 @@
 ---
-title: Conditions d'utilisation — Kinkin Vintage
+title: Conditions d'utilisation
+description: "Conditions d'utilisation de Kinkin Agent, l'outil interne de Kinkin Vintage : qui l'utilise, pour quels comptes, sans garantie donnée à des tiers."
+lang: fr
 ---
 
 # Conditions d'utilisation

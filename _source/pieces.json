@@ -152,13 +152,6 @@
  ],
  "vendues": [
   {
-   "nom": "Caban cuir 140",
-   "taille": "40 US",
-   "img": "11238780038",
-   "vendu_le": "2026-12-18",
-   "titre": "Schott 140 / 740N caban cuir noir 40 US vintage Made in USA pea coat homme"
-  },
-  {
    "nom": "Perfecto 106",
    "taille": "42 US",
    "img": "11063383752",
@@ -216,6 +209,19 @@
  },
  "hero": "10581823231",
  "retirees": [
+  {
+   "ref": "11238780038",
+   "type": "Caban",
+   "nom": "Caban cuir 140",
+   "detail": "Cuir noir, grand col à larges revers, huit boutons à ancre, étiquette « Crafted with Pride in U.S.A. ».",
+   "taille": "40 US",
+   "epoque": "vintage",
+   "couleur": "noir",
+   "prix": 280,
+   "titre": "Schott 140 / 740N caban cuir noir 40 US vintage Made in USA pea coat homme",
+   "img": "11238780038",
+   "sauvegarde": "833ae538"
+  },
   {
    "ref": "11248984774",
    "type": "Perfecto",

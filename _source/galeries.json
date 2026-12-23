@@ -1,0 +1,388 @@
+{
+ "_note": "Galerie et état des pages /piece/ (23/12/2026). Clé = img de pieces.json (ne change pas à la republication). n = rang de la photo dans l'annonce Bleam au premier passage, url = la photo retenue. etat = repris de l'annonce ; légendes vérifiées photo par photo. Images : img/galerie/<clé>-<n>-480.webp et -1000.webp, faites par site_vitrine.py galerie <clé>. Le passage du VPS lit ce fichier, il ne l'écrit pas.",
+ "10581823231": {
+  "etat": "Très bon état, cuir sain et doublure propre. Bords des poignets éclaircis, fondus dans la patine. Toutes les fermetures fonctionnent.",
+  "photos": [
+   {
+    "n": 2,
+    "leg": "Le dos",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10255444488/img_5.webp"
+   },
+   {
+    "n": 5,
+    "leg": "Étiquette « Perfecto Sport Wear, Made By Schott NYC », taille 44, drapeau Made in U.S.A.",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10255444488/img_2.webp"
+   },
+   {
+    "n": 4,
+    "leg": "Le n° 327, frappé dans le cuir",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10255444488/img_3.webp"
+   },
+   {
+    "n": 14,
+    "leg": "Bord de poignet éclairci par le port",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10255444488/img_12.webp"
+   },
+   {
+    "n": 18,
+    "leg": "Largeur d'une aisselle à l'autre, mètre posé à plat",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10255444488/img_17.webp"
+   },
+   {
+    "n": 19,
+    "leg": "Longueur, du col au bas, mètre posé à plat",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10255444488/img_18.webp"
+   }
+  ]
+ },
+ "11063483820": {
+  "etat": "Très bel état vintage, cuir nettoyé et nourri. Patine lustrée aux manches et à la taille, plis souples là où le cuir a travaillé.",
+  "photos": [
+   {
+    "n": 3,
+    "leg": "Le dos",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11063483820/img_2.webp"
+   },
+   {
+    "n": 2,
+    "leg": "Étiquette « Perfecto by Schott N.Y.C. » au motard, Made in USA, taille 38",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11063483820/img_1.webp"
+   },
+   {
+    "n": 8,
+    "leg": "Ticket de poche : modèle 118, taille 38",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11063483820/img_7.webp"
+   },
+   {
+    "n": 4,
+    "leg": "Doublure matelassée noire",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11063483820/img_3.webp"
+   },
+   {
+    "n": 13,
+    "leg": "Largeur d'une aisselle à l'autre, mètre posé à plat",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11063483820/img_12.webp"
+   },
+   {
+    "n": 14,
+    "leg": "Longueur, du col au bas, mètre posé à plat",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11063483820/img_13.webp"
+   }
+  ]
+ },
+ "11048659962": {
+  "etat": "Très bon état vintage, cuir souple. Deux petits accrocs au col, montrés en photo. Toutes les fermetures fonctionnent.",
+  "photos": [
+   {
+    "n": 3,
+    "leg": "Le dos",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11048659962/img_2.webp"
+   },
+   {
+    "n": 4,
+    "leg": "Étiquette au taureau « Perfecto by Schott N.Y.C. », Made in USA, taille 46",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11048659962/img_3.webp"
+   },
+   {
+    "n": 13,
+    "leg": "Les deux petits accrocs au col",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11048659962/img_12.webp"
+   },
+   {
+    "n": 2,
+    "leg": "Doublure matelassée",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11048659962/img_1.webp"
+   },
+   {
+    "n": 15,
+    "leg": "Largeur d'une aisselle à l'autre, mètre posé à plat",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11048659962/img_14.webp"
+   },
+   {
+    "n": 16,
+    "leg": "Longueur, du col au bas, mètre posé à plat",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11048659962/img_15.webp"
+   }
+  ]
+ },
+ "10910689886": {
+  "etat": "Très bon état vintage. Cuir lustré au col et aux épaules, coudes assouplis. Toutes les fermetures fonctionnent.",
+  "photos": [
+   {
+    "n": 3,
+    "leg": "Le dos, pattes de serrage à boucle",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10910689886/img_7.webp"
+   },
+   {
+    "n": 4,
+    "leg": "Étiquette Schott N.Y.C., Made in U.S.A., taille 50",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10910689886/img_4.webp"
+   },
+   {
+    "n": 6,
+    "leg": "La doublure gilet moumoute, retirée",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10910689886/img_11.webp"
+   },
+   {
+    "n": 11,
+    "leg": "Zip laiton, tirette « SCHOTT USA »",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10910689886/img_3.webp"
+   },
+   {
+    "n": 16,
+    "leg": "Largeur d'une aisselle à l'autre, mètre posé à plat",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10910689886/img_15.webp"
+   },
+   {
+    "n": 17,
+    "leg": "Longueur, du col au bas, mètre posé à plat",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10910689886/img_16.webp"
+   }
+  ]
+ },
+ "11259261920": {
+  "etat": "Bel état vintage, avec des griffures de surface, montrées en gros plan. Patine naturelle, surtout aux manches.",
+  "photos": [
+   {
+    "n": 3,
+    "leg": "Le dos",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11259261920/img_2.jpg"
+   },
+   {
+    "n": 2,
+    "leg": "Grand col et étiquette « U.S. 740N Pea Jacket »",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11259261920/img_1.jpg"
+   },
+   {
+    "n": 8,
+    "leg": "Griffures de surface, en gros plan",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11259261920/img_7.jpg"
+   },
+   {
+    "n": 9,
+    "leg": "Le haut du dos et l'épaule, en gros plan",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11259261920/img_8.jpg"
+   },
+   {
+    "n": 14,
+    "leg": "Largeur d'une aisselle à l'autre, mètre posé à plat",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11259261920/img_13.jpg"
+   },
+   {
+    "n": 13,
+    "leg": "Longueur, du col au bas, mètre posé à plat",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11259261920/img_12.jpg"
+   }
+  ]
+ },
+ "10910148538": {
+  "etat": "Très bon état vintage, pressions toutes en place. Cuir éclairci aux manches, aux poches et en haut du dos.",
+  "photos": [
+   {
+    "n": 3,
+    "leg": "Le dos",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10910148538/img_4.webp"
+   },
+   {
+    "n": 4,
+    "leg": "Col en cuir foncé et étiquette Schott N.Y.C.",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10910148538/img_6.webp"
+   },
+   {
+    "n": 8,
+    "leg": "Ticket de poche : modèle 154, taille 44",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10910148538/img_7.webp"
+   },
+   {
+    "n": 2,
+    "leg": "Doublure en laine à carreaux",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10910148538/img_5.webp"
+   },
+   {
+    "n": 12,
+    "leg": "Largeur d'une aisselle à l'autre, mètre posé à plat",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10910148538/img_11.webp"
+   },
+   {
+    "n": 13,
+    "leg": "Longueur, du col au bas, mètre posé à plat",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10910148538/img_12.webp"
+   }
+  ]
+ },
+ "11258075281": {
+  "etat": "Très bon état vintage. Patine naturelle aux manches et aux coutures. Gilet chaud amovible présent ; col amovible d'origine non fourni.",
+  "photos": [
+   {
+    "n": 3,
+    "leg": "Le dos",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11258075281/img_2.jpg"
+   },
+   {
+    "n": 2,
+    "leg": "Col et étiquette Schott",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11258075281/img_1.jpg"
+   },
+   {
+    "n": 12,
+    "leg": "Doublure dorée, gilet chaud amovible",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11258075281/img_11.jpg"
+   },
+   {
+    "n": 13,
+    "leg": "Patine du cuir au poignet, bord-côte",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11258075281/img_12.jpg"
+   },
+   {
+    "n": 18,
+    "leg": "Largeur d'une aisselle à l'autre, mètre posé à plat",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11258075281/img_17.jpg"
+   },
+   {
+    "n": 17,
+    "leg": "Longueur, du col au bas, mètre posé à plat",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11258075281/img_16.jpg"
+   }
+  ]
+ },
+ "10910808990": {
+  "etat": "Très bon état vintage. Épaules lustrées, haut des manches éclairci. Bord-côtes patinés par le port, avec une usure côté intérieur, montrée en photo. Toutes les fermetures fonctionnent. Col fourrure et gilet amovibles non fournis.",
+  "photos": [
+   {
+    "n": 8,
+    "leg": "Le dos",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10910808990/img_7.webp"
+   },
+   {
+    "n": 7,
+    "leg": "Ticket de poche : modèle 184SM, taille 50",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10910808990/img_6.webp"
+   },
+   {
+    "n": 9,
+    "leg": "Liserés éclaircis le long des coutures",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10910808990/img_8.webp"
+   },
+   {
+    "n": 12,
+    "leg": "Doublure signée Schott ; le bord-côte du bas est usé côté intérieur",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10910808990/img_11.webp"
+   },
+   {
+    "n": 15,
+    "leg": "Largeur d'une aisselle à l'autre, mètre posé à plat",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10910808990/img_14.webp"
+   },
+   {
+    "n": 17,
+    "leg": "Longueur, du col au bas, mètre posé à plat",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10910808990/img_16.webp"
+   }
+  ]
+ },
+ "10993759811": {
+  "etat": "Bon état vintage. Deux défauts, montrés en photo : une couture du cuir à reprendre sur quelques centimètres à l'épaule droite, et un petit trou dans la doublure. Toutes les fermetures fonctionnent.",
+  "photos": [
+   {
+    "n": 4,
+    "leg": "Le dos, empiècement en cuir",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10993759811/img_3.webp"
+   },
+   {
+    "n": 2,
+    "leg": "Étiquette « Down by Schott N.Y.C. », Made in USA, taille 50",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10993759811/img_1.webp"
+   },
+   {
+    "n": 13,
+    "leg": "La couture à reprendre, à l'épaule droite",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10993759811/img_12.webp"
+   },
+   {
+    "n": 12,
+    "leg": "Le petit trou dans la doublure",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10993759811/img_11.webp"
+   },
+   {
+    "n": 15,
+    "leg": "Largeur d'une aisselle à l'autre, mètre posé à plat",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10993759811/img_14.webp"
+   },
+   {
+    "n": 16,
+    "leg": "Longueur, du col au bas, mètre posé à plat",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10993759811/img_15.webp"
+   }
+  ]
+ },
+ "11224433031": {
+  "etat": "Très bon état vintage, laine saine. Quelques peluches et fibres libres sur le drap, normales pour une laine feutrée. Toutes les fermetures fonctionnent.",
+  "photos": [
+   {
+    "n": 2,
+    "leg": "Le dos, avec la capuche",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11224433031/img_1.webp"
+   },
+   {
+    "n": 3,
+    "leg": "Étiquette Schott N.Y.C., Made in USA, taille 44",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11224433031/img_2.webp"
+   },
+   {
+    "n": 9,
+    "leg": "Le zip qui fixe la capuche amovible",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11224433031/img_8.webp"
+   },
+   {
+    "n": 4,
+    "leg": "Doublure matelassée",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11224433031/img_3.webp"
+   },
+   {
+    "n": 13,
+    "leg": "Largeur d'une aisselle à l'autre, mètre posé à plat",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11224433031/img_12.webp"
+   },
+   {
+    "n": 14,
+    "leg": "Longueur, du col au bas, mètre posé à plat",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/11224433031/img_13.webp"
+   }
+  ]
+ },
+ "11112078970": {
+  "etat": "Vendu sans capuche : le zip de fixation est visible au col.",
+  "photos": [
+   {
+    "n": 4,
+    "leg": "Le dos",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10022926624/img_9.webp"
+   },
+   {
+    "n": 2,
+    "leg": "Étiquette Schott N.Y.C., Made in U.S.A., taille 44",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10207083765-p1792325929-97dc/img_3_r90.jpg"
+   },
+   {
+    "n": 3,
+    "leg": "Doublure matelassée",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10022926624/img_6.webp"
+   },
+   {
+    "n": 10,
+    "leg": "Étiquette « Crafted with Pride in U.S.A. »",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10022926624/img_7.webp"
+   },
+   {
+    "n": 13,
+    "leg": "Largeur d'une aisselle à l'autre, mètre posé à plat",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10022926624/img_11.webp"
+   },
+   {
+    "n": 15,
+    "leg": "Longueur, du col au bas, mètre posé à plat",
+    "url": "https://f003.backblazeb2.com/file/bleam-eu/accounts/18384941/items/10022926624/img_13.webp"
+   }
+  ]
+ }
+}

@@ -1,5 +1,7 @@
 ---
-title: Règles de confidentialité — Kinkin Vintage
+title: Règles de confidentialité
+description: "Règles de confidentialité de Kinkin Vintage pour Kinkin Agent, son application interne : données utilisées, usage, conservation et contact."
+lang: fr
 ---
 
 # Règles de confidentialité
