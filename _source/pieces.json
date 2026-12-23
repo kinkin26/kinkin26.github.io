@@ -36,7 +36,7 @@
    "taille": "46 US",
    "epoque": "années 80",
    "couleur": "noir",
-   "prix": 350,
+   "prix": 380,
    "titre": "Blouson Schott Perfecto 618/118 cuir noir 46 US vintage années 80 Made in USA biker jacket",
    "img": "11048659962",
    "sauvegarde": "9f5dff33"
@@ -62,10 +62,23 @@
    "taille": "40 US",
    "epoque": "vintage",
    "couleur": "noir",
-   "prix": 230,
+   "prix": 250,
    "titre": "Schott 140 / 740N caban cuir noir vintage 40 US Made in USA leather pea coat",
    "img": "11259261920",
    "sauvegarde": "306b1898"
+  },
+  {
+   "ref": "11258075281",
+   "type": "Aviateur",
+   "nom": "Blouson aviateur 184SM A-2, marron foncé",
+   "detail": "Le blouson de vol de Schott, modèle lancé en 1977. Cuir marron foncé.",
+   "taille": "50 US",
+   "epoque": "années 80-90",
+   "couleur": "marron foncé",
+   "prix": 220,
+   "titre": "Schott 184SM blouson aviateur cuir marron foncé vintage 80-90 50 US Made in USA A-2",
+   "img": "11258075281",
+   "sauvegarde": "646628ed"
   },
   {
    "ref": "10910148538",
@@ -81,19 +94,6 @@
    "sauvegarde": "d9d3b4ac"
   },
   {
-   "ref": "11258075281",
-   "type": "Aviateur",
-   "nom": "Blouson aviateur 184SM A-2, marron foncé",
-   "detail": "Le blouson de vol de Schott, modèle lancé en 1977. Cuir marron foncé.",
-   "taille": "50 US",
-   "epoque": "années 80-90",
-   "couleur": "marron foncé",
-   "prix": 190,
-   "titre": "Schott 184SM blouson aviateur cuir marron foncé vintage 80-90 50 US Made in USA A-2",
-   "img": "11258075281",
-   "sauvegarde": "646628ed"
-  },
-  {
    "ref": "10910808990",
    "type": "Aviateur",
    "nom": "Blouson aviateur 184SM A-2, cuir patiné",
@@ -101,7 +101,7 @@
    "taille": "50 US",
    "epoque": "années 80-90",
    "couleur": "marron",
-   "prix": 140,
+   "prix": 200,
    "titre": "Blouson Schott 184SM A-2 flight jacket cuir marron 50 US années 80-90 vintage",
    "img": "10910808990",
    "sauvegarde": "9de7875d"
