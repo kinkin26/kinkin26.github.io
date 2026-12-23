@@ -333,6 +333,29 @@ footer a{color:#e6d8c4;text-underline-offset:3px}
 <style>.vers-piece{color:inherit;text-decoration:none}.vers-piece:hover{text-decoration:underline}</style>
 </head>
 <body>
+<script>
+/* Entrée : le zip s'ouvre et laisse voir la page. Une fois par visite ; clic, défilement ou touche = passer ; jamais d'attente : pas prête en 2 s, elle s'efface. */
+(()=>{try{
+if(location.hash||sessionStorage.zip||matchMedia('(prefers-reduced-motion:reduce)').matches||(navigator.connection&&navigator.connection.saveData))return;
+const l=innerWidth>innerHeight,n='/img/entree-zip-'+(l?'large':'haut'),d=document,o=d.createElement('div'),c=d.createElement('canvas'),v=d.createElement('video'),g=c.getContext('webgl',{premultipliedAlpha:true,alpha:true});
+if(!g)return;sessionStorage.zip=1;
+o.id='entree';o.setAttribute('aria-hidden','true');o.style.cssText='position:fixed;inset:0;z-index:9999;cursor:pointer;background:#17120f url('+n+'.webp) center/cover;transition:opacity .35s';
+c.width=l?1280:720;c.height=l?720:1280;c.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block';
+o.append(c);d.body.prepend(o);
+let fini=0,joue=0;const fin=()=>{if(fini)return;fini=1;o.style.opacity=0;o.style.pointerEvents='none';setTimeout(()=>{o.remove();v.src=''},380);['wheel','touchmove','keydown'].forEach(e=>removeEventListener(e,fin))};
+o.onclick=fin;['wheel','touchmove','keydown'].forEach(e=>addEventListener(e,fin,{passive:true}));
+const s=(t,x)=>{const q=g.createShader(t);g.shaderSource(q,x);g.compileShader(q);g.attachShader(p,q)},p=g.createProgram();
+s(g.VERTEX_SHADER,'attribute vec2 a;varying vec2 u;void main(){u=vec2(a.x*.5+.5,.5-a.y*.5);gl_Position=vec4(a,0,1);}');
+s(g.FRAGMENT_SHADER,'precision mediump float;varying vec2 u;uniform sampler2D t;void main(){float m=clamp((texture2D(t,vec2(u.x,.5+u.y*.498+.001)).r-.03)*1.08,0.,1.);vec3 k=texture2D(t,vec2(u.x,u.y*.498+.001)).rgb;gl_FragColor=vec4(min(k,vec3(m)),m);}');
+g.linkProgram(p);g.useProgram(p);g.viewport(0,0,c.width,c.height);g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),g.STATIC_DRAW);
+const a=g.getAttribLocation(p,'a');g.enableVertexAttribArray(a);g.vertexAttribPointer(a,2,g.FLOAT,false,0,0);g.bindTexture(g.TEXTURE_2D,g.createTexture());
+[[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE],[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR]].forEach(x=>g.texParameteri(g.TEXTURE_2D,x[0],x[1]));
+const img=()=>{if(fini)return;if(v.readyState>1&&v.currentTime>0){g.texImage2D(g.TEXTURE_2D,0,g.RGB,g.RGB,g.UNSIGNED_BYTE,v);g.drawArrays(g.TRIANGLE_STRIP,0,4);if(!joue){joue=1;o.style.background='none'}}
+if(v.ended)return fin();requestAnimationFrame(img)};
+v.muted=v.playsInline=true;v.setAttribute('playsinline','');v.preload='auto';v.src=n+'.mp4';v.onerror=fin;
+v.play().then(img,fin);setTimeout(()=>{if(!joue)fin()},2000);setTimeout(fin,4500);
+}catch(e){const o=document.getElementById('entree');o&&o.remove()}})();
+</script>
 <a class="saut" href="#pieces">Aller aux pièces</a>
 <header>
 <div class="in">
@@ -595,6 +618,7 @@ footer a{color:#e6d8c4;text-underline-offset:3px}
 </div>
 <div>
 <h2>Outils internes</h2>
+<p>Le zip qui s'ouvre à l'arrivée sur le site est une image de synthèse, faite par ordinateur. Les pièces en vente sont montrées avec de vraies photos.</p>
 <p>Kinkin Vintage utilise une petite application interne, « Kinkin Agent », pour gérer ses propres comptes Google (Google Ads, Gmail, Search Console) et ceux de ses clients locaux qui lui en ont confié la gestion. Cette application n'est pas proposée au public. Voir ses <a href="/confidentialite.html">règles de confidentialité</a> et ses <a href="/conditions.html">conditions d'utilisation</a>.</p>
 </div>
 </div>
