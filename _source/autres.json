@@ -1,0 +1,237 @@
+{
+ "note": "Rafraîchi par site_vitrine.py (site_autres.py). titre = titre Vinted exact ; img = nom des photos.",
+ "pieces": [
+  {
+   "ref": "11205708522",
+   "marque": "Diesel",
+   "nom": "Bomber en cuir suédé",
+   "taille": "L",
+   "prix": 150,
+   "detail": "Marron, doublure à carreaux.",
+   "img": "11205708522",
+   "titre": "Diesel vintage 90 Comfort Range blouson bomber cuir de vachette suédé marron taille L",
+   "sauvegarde": "d7aaa155"
+  },
+  {
+   "ref": "11135833975",
+   "marque": "Chevignon",
+   "nom": "Bomber Port-Avion",
+   "taille": "L",
+   "prix": 140,
+   "detail": "Cuir noir, zip Chevignon en laiton.",
+   "img": "11135833975",
+   "titre": "Bomber Chevignon Port-Avion blouson aviateur cuir de vachette noir L vintage bomber flight jacket",
+   "sauvegarde": "28b856a0"
+  },
+  {
+   "ref": "11206025190",
+   "marque": "Chevignon",
+   "nom": "Flying Wear",
+   "taille": "XL",
+   "prix": 120,
+   "detail": "Cuir noir, zip YKK en laiton, doublure chaude amovible.",
+   "img": "11206025190",
+   "titre": "Blouson aviateur vintage Chevignon Flying Wear cuir vachette noir XL doublure amovible flight jacket",
+   "sauvegarde": "0dfd002a"
+  },
+  {
+   "ref": "11218774598",
+   "marque": "Redskins",
+   "nom": "Territoire",
+   "taille": "XXL",
+   "prix": 100,
+   "detail": "Cuir noir, zip en laiton, gilet matelassé amovible.",
+   "img": "11218774598",
+   "titre": "Redskins Territoire blouson cuir noir XXL vintage gilet amovible col chemise leather jacket",
+   "sauvegarde": "37fffbba"
+  },
+  {
+   "ref": "11294815650",
+   "marque": "Marlboro Classics",
+   "nom": "Veste col cuir",
+   "taille": "L",
+   "prix": 95,
+   "detail": "Toile marron, col en cuir, doublure rayée.",
+   "img": "11294815650",
+   "titre": "Marlboro Classics veste trucker toile marron col cuir L vintage années 90-2000 workwear jacket",
+   "sauvegarde": "49659575"
+  },
+  {
+   "ref": "11218936785",
+   "marque": "Schott",
+   "nom": "Teddy",
+   "taille": "M",
+   "prix": 75,
+   "detail": "Bouton et doublure signés Schott.",
+   "img": "11218936785",
+   "titre": "Schott NYC Teddy blouson laine manches cuir vachette marine crème M varsity jacket chenille",
+   "sauvegarde": "a07f1aad"
+  },
+  {
+   "ref": "11250529409",
+   "marque": "Redskins",
+   "nom": "B32 col fourré",
+   "taille": "XL",
+   "prix": 90,
+   "detail": "Cuir marron, doublure matelassée.",
+   "img": "11250529409",
+   "titre": "Redskins Paris B32 blouson aviateur cuir marron XL vintage Made in France col amovible flight jacket",
+   "sauvegarde": "89d670ef"
+  },
+  {
+   "ref": "11250634386",
+   "marque": "Marlboro Classics",
+   "nom": "Veste en jean",
+   "taille": "L",
+   "prix": 70,
+   "detail": "Patch Marlboro, boutons gravés.",
+   "img": "11250634386",
+   "titre": "Marlboro Classics veste en jean col cuir bleu L vintage années 90-2000 trucker jacket denim",
+   "sauvegarde": "659afb7a"
+  },
+  {
+   "ref": "11140475677",
+   "marque": "Chevignon",
+   "nom": "World Traveler",
+   "taille": "XL",
+   "prix": 100,
+   "detail": "Cuir, doublure en coton.",
+   "img": "11140475677",
+   "titre": "Chevignon World Traveler blouson aviateur cuir noir vintage homme XL Made in France flight jacket",
+   "sauvegarde": "665636a3"
+  },
+  {
+   "ref": "11280618346",
+   "marque": "Redskins",
+   "nom": "Fireman",
+   "taille": "L",
+   "prix": 90,
+   "detail": "Cuir noir, zip en laiton, capuche amovible, doublure écossaise.",
+   "img": "11280618346",
+   "titre": "Redskins fireman clasp jacket veste cuir vachette noir capuche amovible, doublure écossaise laine L",
+   "sauvegarde": "70bc8c89"
+  },
+  {
+   "ref": "11238722712",
+   "marque": "Marlboro Classics",
+   "nom": "Veste en cuir",
+   "taille": "XXL",
+   "prix": 75,
+   "detail": "Cuir de vachette, col chemise.",
+   "img": "11238722712",
+   "titre": "Marlboro Classics Country & Outdoors vintage leather jacket car coat cuir vachette marron foncé XXL",
+   "sauvegarde": "20ae688d"
+  },
+  {
+   "ref": "11165835579",
+   "marque": "Chevignon",
+   "nom": "Chevignon Paris",
+   "taille": "XL",
+   "prix": 90,
+   "detail": "Cuir, col en bord-côte.",
+   "img": "11165835579",
+   "titre": "Chevignon Paris blouson aviateur cuir noir homme XL vintage bomber flight jacket bord-côtes",
+   "sauvegarde": "49e4cb5b"
+  },
+  {
+   "ref": "11305285128",
+   "marque": "Redskins",
+   "nom": "Blouson col chemise",
+   "taille": "XL",
+   "prix": 75,
+   "detail": "Cuir, gilet amovible.",
+   "img": "11305285128",
+   "titre": "Blouson Redskins cuir vachette noir XL gilet amovible col chemise leather jacket vintage casual",
+   "sauvegarde": "c5f49063"
+  },
+  {
+   "ref": "11289150759",
+   "marque": "Redskins",
+   "nom": "Stardust",
+   "taille": "L",
+   "prix": 70,
+   "detail": "Cuir de buffle, col en bord-côte.",
+   "img": "11289150759",
+   "titre": "Redskins Rubbets Stardust blouson bomber cuir de buffle marron foncé L années 2000 flight jacket",
+   "sauvegarde": "19e85419"
+  },
+  {
+   "ref": "11280591412",
+   "marque": "Redskins",
+   "nom": "Stardust",
+   "taille": "XL",
+   "prix": 70,
+   "detail": "Cuir de buffle marron foncé.",
+   "img": "11280591412",
+   "titre": "Redskins Rubbets Stardust bomber cuir buffle marron XL blouson aviateur vintage",
+   "sauvegarde": "16e491e9"
+  },
+  {
+   "ref": "11229800322",
+   "marque": "Redskins",
+   "nom": "Skylab Patrouille de France",
+   "taille": "XL",
+   "prix": 125,
+   "detail": "Bomber noir, gilet matelassé amovible.",
+   "img": "11229800322",
+   "titre": "Bomber Redskins Skylab Drax noir XL gilet amovible Patrouille de France flight jacket",
+   "sauvegarde": "f16193e5"
+  },
+  {
+   "ref": "11305132775",
+   "marque": "Redskins",
+   "nom": "Hurrican Patrouille de France",
+   "taille": "XL",
+   "prix": 75,
+   "detail": "Écusson brodé, doublure pilote.",
+   "img": "11305132775",
+   "titre": "Redskins Hurrican Fighter bomber Patrouille de France collector 60e bleu marine homme XL",
+   "sauvegarde": "0d56f47e"
+  },
+  {
+   "ref": "10942389101",
+   "marque": "Alpha Industries",
+   "nom": "Aviateur effet peau lainée",
+   "taille": "M",
+   "prix": 70,
+   "detail": "Marron, zip en laiton.",
+   "img": "10942389101",
+   "titre": "Alpha Industries blouson aviateur homme marron M effet peau lainée col fausse fourrure flight jacket",
+   "sauvegarde": "3d430a70"
+  },
+  {
+   "ref": "11280733808",
+   "marque": "Redskins",
+   "nom": "B32 à bûchettes",
+   "taille": "M",
+   "prix": 65,
+   "detail": "Cuir marron foncé, zip en laiton, boutons gravés.",
+   "img": "11280733808",
+   "titre": "Blouson aviateur cuir marron foncé M vintage Redskins Jacket Type B32 Army & Civil",
+   "sauvegarde": "c79db666"
+  },
+  {
+   "ref": "11152848767",
+   "marque": "Redskins",
+   "nom": "B32 à bûchettes",
+   "taille": "L",
+   "prix": 65,
+   "detail": "Cuir patiné, étiquette B32.",
+   "img": "11152848767",
+   "titre": "Redskins B32 blouson cuir marron L aviateur distressed vintage",
+   "sauvegarde": "35f120df"
+  },
+  {
+   "ref": "11289066949",
+   "marque": "Marlboro Classics",
+   "nom": "Manteau",
+   "taille": "XL · EU 54",
+   "prix": 40,
+   "detail": "Patch au col, Made in Italy.",
+   "img": "11289066949",
+   "titre": "Marlboro Classics manteau moleskine kaki foncé homme EU 54 doublure matelassée Made in Italy",
+   "sauvegarde": "bed1c17a"
+  }
+ ],
+ "retirees": []
+}
