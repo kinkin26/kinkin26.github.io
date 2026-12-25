@@ -55,19 +55,6 @@
    "sauvegarde": "445396f5"
   },
   {
-   "ref": "11259261920",
-   "type": "Caban",
-   "nom": "Caban cuir 140",
-   "detail": "La version cuir du caban marin, étiquette U.S. 740N Pea Jacket, boutons à ancre.",
-   "taille": "40 US",
-   "epoque": "vintage",
-   "couleur": "noir",
-   "prix": 250,
-   "titre": "Schott 140 / 740N caban cuir noir vintage 40 US Made in USA leather pea coat",
-   "img": "11259261920",
-   "sauvegarde": "306b1898"
-  },
-  {
    "ref": "11258075281",
    "type": "Aviateur",
    "nom": "Blouson aviateur 184SM A-2, marron foncé",
@@ -151,6 +138,14 @@
   "LC"
  ],
  "vendues": [
+  {
+   "ref": "11259261920",
+   "nom": "Caban cuir 140",
+   "taille": "40 US",
+   "img": "11259261920",
+   "vendu_le": "2026-12-25",
+   "anciens": []
+  },
   {
    "nom": "Perfecto 106",
    "taille": "42 US",
