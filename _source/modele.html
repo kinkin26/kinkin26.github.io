@@ -160,6 +160,28 @@ footer a{color:#e6d8c4;text-underline-offset:3px}
 :focus-visible{outline:2px solid var(--bordeaux);outline-offset:3px}
 .confiance :focus-visible,.liens :focus-visible,footer :focus-visible{outline-color:var(--sable)}
 #confiance,#guide,#faq,#boutiques,footer{content-visibility:auto;contain-intrinsic-size:auto 900px}
+/* Accueil 26/12 : blousons en vente juste après le haut de page, deux par ligne sur téléphone */
+@media(max-width:560px){
+.hero{padding-top:20px;padding-bottom:30px}
+.hero .in{display:flex;flex-direction:column;gap:0}
+.hero .in>div{display:contents}
+.hero .in>div>*{order:1}
+.hero h1{font-size:33px;margin:8px 0 16px}
+.hero .mur{order:2;width:100%}
+.hero .mur img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%}
+.hero .in>div>.boutons{order:3;margin-top:18px}
+.hero .in>div>p{order:4;font-size:16px;margin:18px 0 0}
+#pieces{padding-top:34px}
+#pieces .tete{margin-bottom:14px}#pieces .tete p{font-size:13.5px}
+#pieces .filtres{flex-wrap:nowrap;overflow-x:auto;gap:20px;margin-bottom:20px}#pieces .filtres button{white-space:nowrap;flex:none;letter-spacing:.08em}
+#grille{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 14px}
+#grille .txt{padding-top:12px}#grille h3{font-size:17px;line-height:1.25}#grille .txt>p{display:none}
+#grille .meta{font-size:10px;letter-spacing:.06em}
+#grille .bas{flex-direction:column;align-items:flex-start;gap:2px;padding-top:10px}
+#grille .prix{font-size:22px}#grille .prix small{letter-spacing:0;text-transform:none;font-size:11px;line-height:1.35}
+#grille a.bt{letter-spacing:.02em;font-size:11.5px;gap:6px}
+.hero .in>div>.sur{align-self:flex-start;text-align:left;padding-left:0;margin-left:0}
+}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
 <script type="application/ld+json">
@@ -215,6 +237,16 @@ v.play().then(img,fin);setTimeout(()=>{if(!joue)fin()},2000);setTimeout(fin,4500
 </figure>
 </div>
 </section>
+<section class="band" id="pieces" aria-labelledby="t-pieces">
+<div class="in">
+<div class="tete"><div><span class="sur">La sélection</span><h2 id="t-pieces">Les pièces <em>en vente</em></h2></div><p>Sélection mise à jour le {{DATE}}. Prix de l'annonce, TVA non applicable (art. 293 B du CGI), frais de livraison en plus selon la plateforme.</p></div>
+<div class="filtres" role="group" aria-label="Filtrer par type">{{FILTRES}}</div>
+<ul class="grille" id="grille">
+{{PIECES}}
+</ul>
+<p class="note">Prix affichés : prix Vinted du {{DATE}}. Le prix à jour, toutes les photos et la livraison sont sur l'annonce. Une pièce vendue passe dans « Déjà parties ».</p>
+</div>
+</section>
 <section class="chiffres band" aria-label="En bref">
 <div class="in">
 <div><b>{{NB}}</b><span>pièces Schott Made in USA en vente</span></div>
@@ -234,17 +266,7 @@ v.play().then(img,fin);setTimeout(()=>{if(!joue)fin()},2000);setTimeout(fin,4500
 </div>
 </section>
 
-<section class="band" id="pieces" aria-labelledby="t-pieces">
-<div class="in">
-<div class="tete"><div><span class="sur">La sélection</span><h2 id="t-pieces">Les pièces <em>en vente</em></h2></div><p>Sélection mise à jour le {{DATE}}. Prix de l'annonce, TVA non applicable (art. 293 B du CGI), frais de livraison en plus selon la plateforme.</p></div>
-<div class="filtres" role="group" aria-label="Filtrer par type">{{FILTRES}}</div>
-<ul class="grille" id="grille">
-{{PIECES}}
-</ul>
-<p class="note">Prix affichés : prix Vinted du {{DATE}}. Le prix à jour, toutes les photos et la livraison sont sur l'annonce. Une pièce vendue passe dans « Déjà parties ».</p>
-</div>
-</section>
-
+{{AVIS}}
 {{AMBIANCE}}
 {{VENDUES}}
 <section class="band confiance" id="confiance" aria-labelledby="t-conf">
