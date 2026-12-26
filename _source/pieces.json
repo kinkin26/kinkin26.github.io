@@ -16,19 +16,6 @@
    "sauvegarde": "24f7a992"
   },
   {
-   "ref": "11063483820",
-   "type": "Perfecto",
-   "nom": "Perfecto 118",
-   "detail": "Vachette naked noire, étiquette « Crafted with Pride in U.S.A. », ticket de poche lisible.",
-   "taille": "38 US",
-   "epoque": "années 80-90",
-   "couleur": "noir",
-   "prix": 350,
-   "titre": "Blouson Schott Perfecto 118 cuir noir 38 US vintage années 80-90 Made in USA double rider",
-   "img": "11063483820",
-   "sauvegarde": "0814d6b5"
-  },
-  {
    "ref": "11048659962",
    "type": "Perfecto",
    "nom": "Perfecto 618/118",
@@ -138,6 +125,14 @@
   "LC"
  ],
  "vendues": [
+  {
+   "ref": "11063483820",
+   "nom": "Perfecto 118",
+   "taille": "38 US",
+   "img": "11063483820",
+   "vendu_le": "2026-12-26",
+   "anciens": []
+  },
   {
    "ref": "11259261920",
    "nom": "Caban cuir 140",
