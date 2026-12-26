@@ -42,6 +42,22 @@
    "sauvegarde": "445396f5"
   },
   {
+   "ref": "11323528379",
+   "type": "Blouson",
+   "nom": "Barn coat 154 cuir marron",
+   "detail": "Veste longue en cuir marron, col plus foncé, grandes poches à rabat.",
+   "taille": "44 US",
+   "epoque": "années 80-90",
+   "couleur": "marron",
+   "prix": 220,
+   "titre": "Schott 154 barn coat veste cuir marron homme 44 US années 80-90 Made in USA doublure à carreaux",
+   "img": "10910148538",
+   "sauvegarde": "d9d3b4ac",
+   "anciens": [
+    "10910148538"
+   ]
+  },
+  {
    "ref": "11258075281",
    "type": "Aviateur",
    "nom": "Blouson aviateur 184SM A-2, marron foncé",
@@ -53,19 +69,6 @@
    "titre": "Schott 184SM blouson aviateur cuir marron foncé vintage 80-90 50 US Made in USA A-2",
    "img": "11258075281",
    "sauvegarde": "646628ed"
-  },
-  {
-   "ref": "10910148538",
-   "type": "Blouson",
-   "nom": "Barn coat 154 cuir marron",
-   "detail": "Veste longue en cuir marron, col plus foncé, grandes poches à rabat.",
-   "taille": "44 US",
-   "epoque": "années 80-90",
-   "couleur": "marron",
-   "prix": 220,
-   "titre": "Schott Barn Coat 154 blouson cuir homme marron taille 44 US années 80-90 Made in USA",
-   "img": "10910148538",
-   "sauvegarde": "d9d3b4ac"
   },
   {
    "ref": "10910808990",
