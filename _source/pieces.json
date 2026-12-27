@@ -71,19 +71,6 @@
    ]
   },
   {
-   "ref": "10910808990",
-   "type": "Aviateur",
-   "nom": "Blouson aviateur 184SM A-2, cuir patiné",
-   "detail": "Coupe courte, poches à rabat, bords-côtes. Cuir marron patiné.",
-   "taille": "50 US",
-   "epoque": "années 80-90",
-   "couleur": "marron",
-   "prix": 160,
-   "titre": "Blouson Schott 184SM A-2 flight jacket cuir marron 50 US années 80-90 vintage",
-   "img": "10910808990",
-   "sauvegarde": "9de7875d"
-  },
-  {
    "ref": "10993759811",
    "type": "Doudoune",
    "nom": "Doudoune 126 cuir noir",
@@ -202,6 +189,19 @@
  },
  "hero": "10581823231",
  "retirees": [
+  {
+   "ref": "10910808990",
+   "type": "Aviateur",
+   "nom": "Blouson aviateur 184SM A-2, cuir patiné",
+   "detail": "Coupe courte, poches à rabat, bords-côtes. Cuir marron patiné.",
+   "taille": "50 US",
+   "epoque": "années 80-90",
+   "couleur": "marron",
+   "prix": 160,
+   "titre": "Blouson Schott 184SM A-2 flight jacket cuir marron 50 US années 80-90 vintage",
+   "img": "10910808990",
+   "sauvegarde": "9de7875d"
+  },
   {
    "ref": "11238780038",
    "type": "Caban",
