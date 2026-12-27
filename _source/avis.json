@@ -5,31 +5,37 @@
  "sources": [
   {
    "nom": "Vinted kinkin26",
-   "note": "5/5",
-   "nombre": 752,
-   "detail": "473 de membres, 279 automatiques",
-   "url": "https://www.vinted.fr/member/18384941?tab=feedback"
+   "note": "5/5 affiché",
+   "nombre": 759,
+   "detail": "758 positives, 1 négative",
+   "url": "https://www.vinted.fr/member/18384941?tab=feedback",
+   "statut": "Pro",
+   "releve": "2026-12-27"
   },
   {
    "nom": "Vinted qc1982",
-   "note": "5/5",
-   "nombre": 401,
-   "detail": "316 de membres, 85 automatiques",
-   "url": "https://www.vinted.fr/member/231652647?tab=feedback"
+   "note": "5/5 affiché",
+   "nombre": 402,
+   "detail": "401 positives, 1 négative",
+   "url": "https://www.vinted.fr/member/231652647?tab=feedback",
+   "statut": "particulier",
+   "releve": "2026-12-27"
   },
   {
    "nom": "eBay",
    "note": "100 % positives (12 mois)",
    "nombre": 69,
    "detail": "score eBay",
-   "url": "https://www.ebay.fr/fdbk/feedback_profile/kinkinvintage?filter=feedback_page:RECEIVED_AS_SELLER"
+   "url": "https://www.ebay.fr/fdbk/feedback_profile/kinkinvintage?filter=feedback_page:RECEIVED_AS_SELLER",
+   "releve": "2026-12-21"
   },
   {
    "nom": "Etsy",
    "note": "aucun avis pour l'instant",
    "nombre": 0,
    "detail": "boutique ouverte depuis 4 mois",
-   "url": "https://kinkinvintagefr.etsy.com/"
+   "url": "https://kinkinvintagefr.etsy.com/",
+   "releve": "2026-12-21"
   }
  ],
  "avis": [
@@ -317,5 +323,6 @@
    "theme": "qualité",
    "accueil": false
   }
- ]
+ ],
+ "releve_sources": "2026-12-27"
 }
