@@ -13,17 +13,6 @@
    "sauvegarde": "d7aaa155"
   },
   {
-   "ref": "11135833975",
-   "marque": "Chevignon",
-   "nom": "Bomber Port-Avion",
-   "taille": "L",
-   "prix": 140,
-   "detail": "Cuir noir, zip Chevignon en laiton.",
-   "img": "11135833975",
-   "titre": "Bomber Chevignon Port-Avion blouson aviateur cuir de vachette noir L vintage bomber flight jacket",
-   "sauvegarde": "28b856a0"
-  },
-  {
    "ref": "11206025190",
    "marque": "Chevignon",
    "nom": "Flying Wear",
@@ -189,5 +178,17 @@
    "sauvegarde": "35f120df"
   }
  ],
- "retirees": []
+ "retirees": [
+  {
+   "ref": "11135833975",
+   "marque": "Chevignon",
+   "nom": "Bomber Port-Avion",
+   "taille": "L",
+   "prix": 140,
+   "detail": "Cuir noir, zip Chevignon en laiton.",
+   "img": "11135833975",
+   "titre": "Bomber Chevignon Port-Avion blouson aviateur cuir de vachette noir L vintage bomber flight jacket",
+   "sauvegarde": "28b856a0"
+  }
+ ]
 }
