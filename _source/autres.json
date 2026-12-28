@@ -145,17 +145,6 @@
    "sauvegarde": "f16193e5"
   },
   {
-   "ref": "11305132775",
-   "marque": "Redskins",
-   "nom": "Hurrican Patrouille de France",
-   "taille": "XL",
-   "prix": 75,
-   "detail": "Écusson brodé, doublure pilote.",
-   "img": "11305132775",
-   "titre": "Redskins Hurrican Fighter bomber Patrouille de France collector 60e bleu marine homme XL",
-   "sauvegarde": "0d56f47e"
-  },
-  {
    "ref": "11280733808",
    "marque": "Redskins",
    "nom": "B32 à bûchettes",
@@ -179,6 +168,17 @@
   }
  ],
  "retirees": [
+  {
+   "ref": "11305132775",
+   "marque": "Redskins",
+   "nom": "Hurrican Patrouille de France",
+   "taille": "XL",
+   "prix": 75,
+   "detail": "Écusson brodé, doublure pilote.",
+   "img": "11305132775",
+   "titre": "Redskins Hurrican Fighter bomber Patrouille de France collector 60e bleu marine homme XL",
+   "sauvegarde": "0d56f47e"
+  },
   {
    "ref": "11135833975",
    "marque": "Chevignon",
