@@ -42,19 +42,6 @@
    "sauvegarde": "3a38f59e"
   },
   {
-   "ref": "11359686031",
-   "img": "11359686031",
-   "titre": "Schott 140 - 740N caban cuir noir vintage Made in USA 40 US leather peacoat",
-   "type": "Blouson",
-   "nom": "Schott type 140 / U.S. 740N caban cuir noir 40 US vintage",
-   "detail": "Version cuir du 740N. Étiquette de col « U.S. 740N Pea Jacket », Made in USA.",
-   "taille": "40 US",
-   "epoque": "vintage",
-   "couleur": "",
-   "prix": 280,
-   "sauvegarde": "0742ce30"
-  },
-  {
    "ref": "11345090889",
    "img": "11345090889",
    "titre": "Schott 140 / U.S. 740N caban cuir noir 40 US vintage Made in USA leather pea coat homme",
@@ -167,6 +154,14 @@
   "LC"
  ],
  "vendues": [
+  {
+   "ref": "11359686031",
+   "nom": "Schott type 140 / U.S. 740N caban cuir noir 40 US vintage",
+   "taille": "40 US",
+   "img": "11359686031",
+   "vendu_le": "2026-12-31",
+   "anciens": []
+  },
   {
    "ref": "11063483820",
    "nom": "Perfecto 118",
