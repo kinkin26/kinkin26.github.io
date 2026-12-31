@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30",
+ "maj": "2026-12-31",
  "note": "Rafraîchi par : python3 -I ~/KINKIN_OS/atelier/scripts/site_vitrine.py rafraichir (Bleam). titre = titre Vinted exact, sert à suivre la pièce après republication. img = nom des photos.",
  "pieces": [
   {
@@ -27,6 +27,19 @@
    "titre": "Blouson Schott Perfecto 618/118 cuir noir 46 US vintage années 80 Made in USA biker jacket",
    "img": "11048659962",
    "sauvegarde": "9f5dff33"
+  },
+  {
+   "ref": "11371771425",
+   "img": "11371771425",
+   "titre": "Schott Perfecto 615 blouson cuir noir 48 US Made in USA vintage biker laçage latéral",
+   "type": "Blouson",
+   "nom": "Schott Perfecto 615 blouson cuir noir 48 US",
+   "detail": "Schott Perfecto 615 blouson cuir noir 48 US Made in USA vintage biker laçage latéral",
+   "taille": "48 US",
+   "epoque": "vintage",
+   "couleur": "",
+   "prix": 340,
+   "sauvegarde": "3a38f59e"
   },
   {
    "ref": "11359686031",
