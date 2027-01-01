@@ -55,19 +55,6 @@
    "sauvegarde": "2ec84b76"
   },
   {
-   "ref": "10910689886",
-   "type": "Blouson",
-   "nom": "Blouson 693 cuir noir",
-   "detail": "Col chemise, zip central, doublure moumoute amovible.",
-   "taille": "50 US",
-   "epoque": "vintage",
-   "couleur": "noir",
-   "prix": 260,
-   "titre": "Schott 693 blouson cuir noir 50 US Made in USA doublure moumoute amovible",
-   "img": "10910689886",
-   "sauvegarde": "445396f5"
-  },
-  {
    "ref": "11258075281",
    "type": "Aviateur",
    "nom": "Blouson aviateur 184SM A-2, marron foncé",
@@ -141,6 +128,14 @@
   "LC"
  ],
  "vendues": [
+  {
+   "ref": "10910689886",
+   "nom": "Blouson 693 cuir noir",
+   "taille": "50 US",
+   "img": "10910689886",
+   "vendu_le": "2027-01-01",
+   "anciens": []
+  },
   {
    "ref": "11359686031",
    "nom": "Schott type 140 / U.S. 740N caban cuir noir 40 US vintage",
